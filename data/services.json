@@ -1,0 +1,349 @@
+{
+  "groups": [
+    {"id": "soporte", "name": "Soporte y mantenimiento", "icon": "wrench", "blurb": "Para que tu computador vuelva a funcionar rápido."},
+    {"id": "redes", "name": "Redes y conectividad", "icon": "network", "blurb": "Internet estable en tu casa u oficina."},
+    {"id": "seguridad", "name": "Seguridad electrónica", "icon": "camera", "blurb": "Cámaras que puedes ver desde el celular."},
+    {"id": "venta", "name": "Venta y asesoría", "icon": "bag", "blurb": "Compra con criterio y con respaldo."}
+  ],
+  "items": [
+    {
+      "slug": "soporte-tecnico-presencial", "group": "soporte",
+      "name": "Soporte técnico presencial",
+      "short": "Vamos hasta tu casa u oficina a diagnosticar y resolver la falla.",
+      "h1": "Soporte técnico presencial en Medellín",
+      "title": "Soporte técnico a domicilio en Medellín | JMSYSTEMS",
+      "desc": "Técnico a domicilio en Medellín, el Valle de Aburrá y el Oriente antioqueño. Diagnosticamos y resolvemos fallas de tu computador o red. Cotiza por WhatsApp.",
+      "intro": "Cuando el equipo falla y no puedes trabajar, lo más útil es que un técnico vaya hasta donde estás. Llegamos a tu casa u oficina, revisamos el problema en el sitio y, si se puede resolver ahí mismo, lo dejamos funcionando en la misma visita.",
+      "when": ["El computador no enciende, se reinicia o se apaga solo", "Internet o la red de la oficina fallan y no sabes por qué", "Necesitas revisar varios equipos sin llevarlos a un taller", "Tienes un computador de escritorio con muchos cables y prefieres que lo atendamos en su sitio"],
+      "includes": ["Visita a domicilio en Medellín y el Valle de Aburrá", "Diagnóstico del equipo y de su entorno: red, cargador y periféricos", "Reparación o ajuste en el sitio cuando es posible", "Recomendación clara si hace falta cambiar una pieza"],
+      "faq": [
+        {"q": "¿Cuánto cuesta la visita?", "a": "Si la visita es solo para cotizar, el desplazamiento cuesta $20.000 en Medellín y el Valle de Aburrá, y $50.000 en el Oriente antioqueño. Si decides hacer el trabajo con nosotros, no lo cobramos."},
+        {"q": "¿Qué días atienden a domicilio?", "a": "De lunes a viernes, de 8:00 a. m. a 5:00 p. m. En el Oriente antioqueño el servicio se agenda con anticipación."}
+      ],
+      "related": ["soporte-tecnico-remoto", "reparacion-de-computadores", "mantenimiento-correctivo"], "cats": []
+    },
+    {
+      "slug": "soporte-tecnico-remoto", "group": "soporte",
+      "name": "Soporte técnico remoto",
+      "short": "Te ayudamos por videollamada o acceso remoto, sin moverte de tu sitio.",
+      "h1": "Soporte técnico remoto en Medellín y toda Colombia",
+      "title": "Soporte técnico remoto para computadores | JMSYSTEMS",
+      "desc": "Soporte técnico remoto por videollamada o acceso remoto para fallas de software, programas, correo e impresoras. Sin moverte de tu casa u oficina.",
+      "intro": "Muchas fallas de software se resuelven sin que nadie tenga que desplazarse. Nos conectamos a tu computador por videollamada o con acceso remoto, vemos lo que ocurre en tu pantalla y lo corregimos contigo en línea.",
+      "when": ["Un programa no abre, se cierra solo o muestra errores", "Necesitas configurar el correo, una impresora o una aplicación", "El computador va lento por programas o ajustes y no por una pieza dañada", "Estás fuera de Medellín y necesitas ayuda técnica de confianza"],
+      "includes": ["Atención por videollamada o con acceso remoto", "Revisión de programas, configuración y actualizaciones", "Orientación paso a paso para que sepas cómo se resolvió", "Aviso claro si el problema requiere una visita presencial"],
+      "faq": [
+        {"q": "¿Qué necesito para recibir soporte remoto?", "a": "Un computador con internet y, si usamos acceso remoto, que aceptes la conexión durante la sesión. Te guiamos en cada paso."},
+        {"q": "¿Sirve para fallas de hardware?", "a": "No. Si el problema es de una pieza (disco, memoria, pantalla), el soporte remoto sirve para diagnosticar y, si hace falta, coordinamos una visita presencial."}
+      ],
+      "related": ["soporte-tecnico-presencial", "instalacion-y-actualizacion-de-software", "configuracion-de-impresoras"], "cats": []
+    },
+    {
+      "slug": "mantenimiento-preventivo", "group": "soporte",
+      "name": "Mantenimiento preventivo",
+      "short": "Limpieza interna, revisión de temperaturas y optimización general.",
+      "h1": "Mantenimiento preventivo de computadores en Medellín",
+      "title": "Mantenimiento preventivo de computadores en Medellín",
+      "desc": "Mantenimiento preventivo de portátiles y computadores en Medellín desde $80.000: limpieza interna, revisión de temperaturas y optimización. Cotiza por WhatsApp.",
+      "intro": "Con el uso, el polvo se acumula, la pasta térmica se reseca y el sistema se llena de procesos innecesarios. El mantenimiento preventivo evita que eso termine en una falla: dejamos el equipo limpio, fresco y funcionando mejor.",
+      "when": ["Tu portátil se calienta mucho o el ventilador suena fuerte", "Hace más de un año que el equipo no se limpia por dentro", "El computador va más lento que antes sin una razón clara", "Quieres cuidar un equipo de trabajo para que no falle en mal momento"],
+      "includes": ["Limpieza interna de polvo y ventiladores", "Revisión de temperaturas y estado general", "Optimización del sistema y de los programas de inicio", "Recomendaciones para alargar la vida del equipo"],
+      "faq": [
+        {"q": "¿Cuánto cuesta y cuánto tarda un mantenimiento?", "a": "Los mantenimientos parten desde $80.000 y tardan aproximadamente 1 hora, aunque depende del estado del equipo y de si hay que cambiar piezas. Escríbenos y te damos el valor exacto."},
+        {"q": "¿Cada cuánto conviene hacerlo?", "a": "Como referencia, una vez al año para uso normal, y con más frecuencia si el equipo trabaja en lugares con polvo o muchas horas al día."}
+      ],
+      "related": ["mantenimiento-correctivo", "optimizacion-y-repotenciacion", "reparacion-de-computadores"], "cats": ["soportes-proteccion"]
+    },
+    {
+      "slug": "mantenimiento-correctivo", "group": "soporte",
+      "name": "Mantenimiento correctivo",
+      "short": "Diagnóstico y reparación de fallas puntuales en tu equipo.",
+      "h1": "Mantenimiento correctivo de computadores en Medellín",
+      "title": "Mantenimiento correctivo de computadores | JMSYSTEMS",
+      "desc": "Diagnóstico y reparación de fallas puntuales de tu computador en Medellín. Reparaciones con 15 días de garantía. Cotiza por WhatsApp.",
+      "intro": "El mantenimiento correctivo es para cuando ya hay una falla concreta: algo dejó de funcionar y hay que encontrar por qué. Diagnosticamos la causa, te explicamos qué pasó y reparamos lo necesario.",
+      "when": ["El equipo muestra pantalla azul, se congela o se apaga", "No carga la batería o el cargador dejó de funcionar", "El teclado, el touchpad o los puertos USB no responden", "El computador hace ruidos extraños o huele a quemado"],
+      "includes": ["Diagnóstico de la falla", "Reparación o cambio de la pieza afectada", "Pruebas de funcionamiento antes de entregar", "15 días de garantía en la reparación"],
+      "faq": [
+        {"q": "¿Cuánto cuesta una reparación?", "a": "Depende de la falla y de si hay que cambiar piezas. Te damos un valor claro después del diagnóstico y antes de empezar."},
+        {"q": "¿Dan garantía?", "a": "Sí. Las reparaciones tienen 15 días de garantía."}
+      ],
+      "related": ["reparacion-de-computadores", "mantenimiento-preventivo", "soporte-tecnico-presencial"], "cats": []
+    },
+    {
+      "slug": "reparacion-de-computadores", "group": "soporte",
+      "name": "Reparación de computadores",
+      "short": "Portátiles y equipos de escritorio, de cualquier marca.",
+      "h1": "Reparación de computadores y portátiles en Medellín",
+      "title": "Reparación de computadores y portátiles en Medellín",
+      "desc": "Reparación de portátiles y computadores de escritorio de cualquier marca en Medellín y el Valle de Aburrá. 15 días de garantía. Cotiza por WhatsApp.",
+      "intro": "Reparamos portátiles y computadores de escritorio de cualquier marca. Revisamos el equipo, te contamos qué tiene y cuánto cuesta arreglarlo, y solo continuamos si estás de acuerdo.",
+      "when": ["El equipo no enciende o no da imagen", "La pantalla está rota, con líneas o muy oscura", "El disco duro falla y tienes archivos importantes", "Un líquido cayó sobre el teclado o el equipo"],
+      "includes": ["Revisión del equipo y diagnóstico por escrito en WhatsApp", "Cambio de piezas cuando haga falta", "Pruebas finales de funcionamiento", "15 días de garantía en la reparación"],
+      "faq": [
+        {"q": "¿Reparan portátiles de cualquier marca?", "a": "Sí: atendemos equipos de marcas como ASUS, HP, Lenovo, Dell y otras. Cuéntanos el modelo y la falla al escribirnos."},
+        {"q": "¿Pueden recuperar mi información?", "a": "Depende del daño. En el diagnóstico revisamos si el disco responde y te decimos qué es posible hacer antes de intervenir el equipo."}
+      ],
+      "related": ["mantenimiento-correctivo", "instalacion-de-ssd-y-ampliacion-de-ram", "formateo-e-instalacion-de-windows"], "cats": ["computadores"]
+    },
+    {
+      "slug": "formateo-e-instalacion-de-windows", "group": "soporte",
+      "name": "Formateo e instalación de Windows",
+      "short": "Instalación limpia con tus programas esenciales configurados.",
+      "h1": "Formateo e instalación de Windows en Medellín",
+      "title": "Formateo e instalación de Windows en Medellín",
+      "desc": "Formateo e instalación limpia de Windows en Medellín, con controladores y programas esenciales configurados. Presencial o remoto. Cotiza por WhatsApp.",
+      "intro": "Cuando el sistema está lleno de errores, virus o simplemente muy lento, una instalación limpia de Windows es la solución más efectiva. Respaldamos lo importante, instalamos el sistema desde cero y dejamos lo esencial listo para trabajar.",
+      "when": ["Windows no inicia o falla constantemente", "El computador tiene virus o programas que no puedes quitar", "Compraste un equipo y quieres empezar con el sistema limpio", "Cambiaste el disco por un SSD y necesitas instalar el sistema"],
+      "includes": ["Respaldo de tu información antes de formatear", "Instalación limpia de Windows", "Controladores del equipo y actualizaciones", "Programas esenciales configurados"],
+      "faq": [
+        {"q": "¿Pierdo mis archivos al formatear?", "a": "Antes de formatear respaldamos tus archivos importantes y te los devolvemos al terminar. Confírmanos qué carpetas necesitas conservar."},
+        {"q": "¿Se puede hacer de forma remota?", "a": "En algunos casos sí. Si el equipo no inicia, lo más práctico es una visita presencial."}
+      ],
+      "related": ["instalacion-y-actualizacion-de-software", "optimizacion-y-repotenciacion", "instalacion-de-ssd-y-ampliacion-de-ram"], "cats": []
+    },
+    {
+      "slug": "optimizacion-y-repotenciacion", "group": "soporte",
+      "name": "Optimización y repotenciación",
+      "short": "Le devolvemos velocidad a tu equipo actual, sin comprar uno nuevo.",
+      "h1": "Optimización y repotenciación de computadores en Medellín",
+      "title": "Repotenciación y optimización de computadores | JMSYSTEMS",
+      "desc": "Repotenciamos y optimizamos tu computador en Medellín para que vuelva a ser rápido, con SSD, más memoria RAM y ajustes. Evita comprar uno nuevo.",
+      "intro": "Un computador lento no siempre necesita reemplazo. Muchas veces, un SSD, más memoria RAM y una buena limpieza del sistema lo dejan trabajando como nuevo por una fracción del costo de comprar otro.",
+      "when": ["Tu equipo tarda varios minutos en encender", "Los programas se congelan cuando abres varias cosas a la vez", "Aún funciona bien pero se siente lento frente a lo que necesitas", "Quieres alargar la vida útil de un equipo de oficina"],
+      "includes": ["Diagnóstico de qué limita al equipo", "Recomendación de mejora: SSD, RAM o ajuste del sistema", "Instalación y migración de tu información", "Optimización del arranque y de los programas"],
+      "faq": [
+        {"q": "¿Qué mejora más: SSD o RAM?", "a": "En equipos con disco duro mecánico, el SSD suele dar el cambio más notorio. La RAM ayuda cuando trabajas con muchos programas a la vez. Lo definimos con un diagnóstico."},
+        {"q": "¿Todos los equipos se pueden repotenciar?", "a": "No siempre. Algunos portátiles tienen memoria soldada o límites del procesador. Te lo decimos con honestidad antes de gastar."}
+      ],
+      "related": ["instalacion-de-ssd-y-ampliacion-de-ram", "mantenimiento-preventivo", "formateo-e-instalacion-de-windows"], "cats": ["computadores"]
+    },
+    {
+      "slug": "instalacion-y-actualizacion-de-software", "group": "soporte",
+      "name": "Instalación y actualización de software",
+      "short": "Programas, controladores y actualizaciones al día.",
+      "h1": "Instalación y actualización de software en Medellín",
+      "title": "Instalación y actualización de software | JMSYSTEMS",
+      "desc": "Instalamos y actualizamos programas, controladores y sistema operativo en tu computador en Medellín. Presencial o remoto. Cotiza por WhatsApp.",
+      "intro": "Tener los programas correctos, bien instalados y actualizados evita errores y vulnerabilidades. Instalamos y configuramos el software que necesitas para trabajar, estudiar o administrar tu negocio.",
+      "when": ["Necesitas instalar programas de oficina, diseño o contabilidad", "Un controlador falta o está desactualizado y algo no funciona", "Windows pide actualizaciones que fallan o no terminan", "Estrenaste un equipo y quieres dejarlo listo para trabajar"],
+      "includes": ["Instalación y configuración de los programas que necesitas", "Actualización de controladores y del sistema", "Ajustes de seguridad básicos", "Atención presencial o por acceso remoto"],
+      "faq": [
+        {"q": "¿Instalan programas con licencia?", "a": "Instalamos los programas que tengan licencia o sean de uso gratuito. Si necesitas una licencia, te orientamos sobre las opciones disponibles."},
+        {"q": "¿Pueden hacerlo de forma remota?", "a": "Sí, en la mayoría de casos con acceso remoto o videollamada."}
+      ],
+      "related": ["soporte-tecnico-remoto", "formateo-e-instalacion-de-windows", "configuracion-de-impresoras"], "cats": []
+    },
+    {
+      "slug": "instalacion-de-ssd-y-ampliacion-de-ram", "group": "soporte",
+      "name": "Instalación de SSD y ampliación de RAM",
+      "short": "El upgrade con mejor relación costo-beneficio para tu equipo.",
+      "h1": "Instalación de SSD y ampliación de RAM en Medellín",
+      "title": "Instalación de SSD y ampliación de RAM en Medellín",
+      "desc": "Instalamos SSD y ampliamos la memoria RAM de tu portátil o computador en Medellín. Migramos tu información. Cotiza por WhatsApp.",
+      "intro": "Cambiar el disco por un SSD y ampliar la memoria RAM es la mejora más rentable para un computador que se siente lento. Revisamos qué admite tu equipo, instalamos las piezas y trasladamos tu información.",
+      "when": ["El equipo aún usa un disco duro mecánico", "Te quedas sin espacio de almacenamiento", "Tienes 4 u 8 GB de RAM y trabajas con varios programas abiertos", "Quieres que tu portátil encienda y abra programas más rápido"],
+      "includes": ["Revisión de compatibilidad de tu equipo", "Instalación del SSD o de los módulos de RAM", "Migración de tu sistema y archivos o instalación limpia", "Pruebas de funcionamiento"],
+      "faq": [
+        {"q": "¿Puedo conservar mis archivos y programas?", "a": "Sí. Podemos clonar tu disco actual al SSD nuevo para que todo quede como lo tenías, pero más rápido."},
+        {"q": "¿Cómo sé cuánta RAM admite mi equipo?", "a": "Escríbenos el modelo exacto por WhatsApp y te confirmamos qué tipo y cuánta memoria admite."}
+      ],
+      "related": ["optimizacion-y-repotenciacion", "reparacion-de-computadores", "venta-de-computadores-y-componentes"], "cats": ["computadores"]
+    },
+    {
+      "slug": "configuracion-de-impresoras", "group": "soporte",
+      "name": "Configuración de impresoras",
+      "short": "Instalación, conexión en red y solución de errores de impresión.",
+      "h1": "Configuración de impresoras en Medellín",
+      "title": "Configuración de impresoras en red | JMSYSTEMS",
+      "desc": "Instalamos y configuramos impresoras en Medellín: conexión por USB, Wi-Fi o red de oficina, y solución de errores de impresión. Cotiza por WhatsApp.",
+      "intro": "Una impresora que no imprime frena el trabajo de toda la oficina. Instalamos la impresora, la conectamos por cable, Wi-Fi o red, y dejamos configurados los computadores que la van a usar.",
+      "when": ["Compraste una impresora y no logras conectarla", "Solo un computador imprime y los demás no la encuentran", "Aparecen errores de cola de impresión o de controlador", "Cambiaste el router y la impresora perdió la conexión"],
+      "includes": ["Instalación de controladores", "Conexión por USB, Wi-Fi o red local", "Configuración en uno o varios computadores", "Prueba de impresión y, si aplica, de escaneo"],
+      "faq": [
+        {"q": "¿Configuran impresoras multifuncionales?", "a": "Sí, incluyendo la función de escáner cuando el equipo la tiene."},
+        {"q": "¿Se puede hacer de forma remota?", "a": "Muchas veces sí, siempre que la impresora ya esté encendida y conectada a la red."}
+      ],
+      "related": ["instalacion-y-configuracion-de-wi-fi", "soporte-tecnico-remoto", "instalacion-de-redes"], "cats": []
+    },
+
+    {
+      "slug": "instalacion-de-redes", "group": "redes",
+      "name": "Instalación de redes",
+      "short": "Redes cableadas e inalámbricas para hogar o empresa.",
+      "h1": "Instalación de redes para casa y empresa en Medellín",
+      "title": "Instalación de redes para hogar y empresa | JMSYSTEMS",
+      "desc": "Instalación de redes cableadas e inalámbricas para casa, oficina o negocio en Medellín y el Valle de Aburrá. Cotiza por WhatsApp.",
+      "intro": "Una buena red es la base de cualquier oficina o casa conectada. Planeamos e instalamos tu red para que cada equipo, impresora y cámara tenga una conexión estable.",
+      "when": ["Abres una oficina o un local y necesitas conectar todos los equipos", "Tu red actual se cae o es lenta en varias zonas", "Quieres separar la red de visitantes de la red de trabajo", "Vas a sumar impresoras, cámaras u otros dispositivos a la red"],
+      "includes": ["Visita para planear la red", "Instalación de equipos de red y puntos de conexión", "Configuración y pruebas de velocidad y cobertura", "Documentación básica de cómo quedó la red"],
+      "faq": [
+        {"q": "¿Instalan redes en casas y en empresas?", "a": "Sí, de ambos tipos. Para empresas también ofrecemos soporte continuo mediante planes mensuales."},
+        {"q": "¿Cuánto cuesta?", "a": "Depende del tamaño y de los puntos de red. Visitamos el sitio y te damos una cotización clara. Si decides hacer el trabajo con nosotros, no cobramos el desplazamiento."}
+      ],
+      "related": ["cableado-estructurado", "configuracion-de-routers-y-switches", "instalacion-y-configuracion-de-wi-fi"], "cats": []
+    },
+    {
+      "slug": "cableado-estructurado", "group": "redes",
+      "name": "Cableado estructurado",
+      "short": "Cableado ordenado y certificado para datos y punto de red.",
+      "h1": "Cableado estructurado en Medellín",
+      "title": "Cableado estructurado para oficinas en Medellín",
+      "desc": "Cableado estructurado para oficinas y locales en Medellín: puntos de red ordenados, rotulados y probados. Cotiza por WhatsApp.",
+      "intro": "El cableado estructurado organiza todos los puntos de red de un lugar en un sistema ordenado, identificado y fácil de mantener. Es la diferencia entre una oficina llena de cables sueltos y una red que se puede ampliar sin dolores de cabeza.",
+      "when": ["Remodelas o abres una oficina y necesitas puntos de red", "Tienes cables sueltos y no sabes cuál va a dónde", "Necesitas más puntos de red para nuevos puestos de trabajo", "Quieres una instalación que se pueda ampliar y mantener"],
+      "includes": ["Diseño de los puntos de red", "Tendido de cable y montaje de tomas", "Identificación de cada punto", "Pruebas de conectividad"],
+      "faq": [
+        {"q": "¿Qué diferencia hay con tender cable por tender?", "a": "El cableado estructurado sigue un orden: puntos rotulados, recorrido limpio y pruebas. Eso hace que encontrar fallas y crecer después sea mucho más fácil."},
+        {"q": "¿Trabajan en oficinas ya ocupadas?", "a": "Sí. Coordinamos horarios para interrumpir lo menos posible."}
+      ],
+      "related": ["organizacion-de-racks-y-cableado", "instalacion-de-redes", "configuracion-de-routers-y-switches"], "cats": []
+    },
+    {
+      "slug": "configuracion-de-routers-y-switches", "group": "redes",
+      "name": "Configuración de routers y switches",
+      "short": "Configuramos tus equipos de red para máximo rendimiento.",
+      "h1": "Configuración de routers y switches en Medellín",
+      "title": "Configuración de routers y switches en Medellín",
+      "desc": "Configuramos routers, switches y redes en Medellín: seguridad, velocidad, redes separadas y soluciones a caídas de internet. Cotiza por WhatsApp.",
+      "intro": "Un router o un switch mal configurado desperdicia la velocidad que pagas. Ajustamos tus equipos de red para que funcionen estables, seguros y bien repartidos entre los dispositivos.",
+      "when": ["La velocidad de internet es mucho menor de la contratada", "Hay zonas donde la conexión se cae o no llega", "Quieres cambiar la clave o proteger mejor tu red", "Compraste un router o un switch y no sabes configurarlo"],
+      "includes": ["Revisión de la configuración actual", "Ajuste de seguridad, canales y distribución", "Configuración de redes separadas si las necesitas", "Pruebas de velocidad y de estabilidad"],
+      "faq": [
+        {"q": "¿Pueden configurar el router que me dio mi proveedor de internet?", "a": "Sí, en la medida en que el proveedor permita modificar su configuración. Te contamos qué se puede ajustar."},
+        {"q": "¿Qué es un switch y para qué sirve?", "a": "Es un equipo que reparte la conexión de red a varios dispositivos por cable. Se usa cuando se necesitan más puertos de red de los que trae el router."}
+      ],
+      "related": ["instalacion-y-configuracion-de-wi-fi", "instalacion-de-redes", "organizacion-de-racks-y-cableado"], "cats": []
+    },
+    {
+      "slug": "instalacion-y-configuracion-de-wi-fi", "group": "redes",
+      "name": "Instalación y configuración de Wi-Fi",
+      "short": "Cobertura óptima en toda tu casa u oficina.",
+      "h1": "Instalación y configuración de Wi-Fi en Medellín",
+      "title": "Instalación y configuración de Wi-Fi en Medellín",
+      "desc": "Mejoramos el Wi-Fi de tu casa u oficina en Medellín: ubicación de equipos, repetidores y puntos de acceso para cobertura en todos los espacios.",
+      "intro": "Si el Wi-Fi no llega a todos los espacios, o se cae cuando se conectan varios dispositivos, el problema suele ser la ubicación y la configuración de los equipos. Lo revisamos y lo corregimos para que tengas buena señal en cada rincón.",
+      "when": ["Hay habitaciones u oficinas donde la señal no llega", "El Wi-Fi se pone lento cuando hay muchas personas conectadas", "Vives en una casa o apartamento grande", "Tu negocio ofrece Wi-Fi a clientes y necesita estar separado de la red interna"],
+      "includes": ["Revisión de dónde está y cómo funciona tu Wi-Fi actual", "Reubicación o instalación de puntos de acceso o repetidores", "Configuración de seguridad y de canales", "Pruebas de cobertura en las zonas críticas"],
+      "faq": [
+        {"q": "¿Un repetidor soluciona la falta de cobertura?", "a": "A veces. Dependiendo de la distribución del lugar, un punto de acceso conectado por cable da mejor resultado. Lo evaluamos en la visita."},
+        {"q": "¿Pueden dejar una red para invitados?", "a": "Sí, podemos configurar una red separada para visitantes o clientes."}
+      ],
+      "related": ["configuracion-de-routers-y-switches", "instalacion-de-redes", "configuracion-de-impresoras"], "cats": []
+    },
+    {
+      "slug": "organizacion-de-racks-y-cableado", "group": "redes",
+      "name": "Organización de racks y cableado",
+      "short": "Orden e identificación de cableado para fácil mantenimiento.",
+      "h1": "Organización de racks y cableado en Medellín",
+      "title": "Organización de racks y cableado en Medellín",
+      "desc": "Organizamos racks, patch panels y cableado de red en Medellín: orden, rotulado e identificación para mantener tu infraestructura.",
+      "intro": "Un rack desordenado hace que cualquier falla tarde horas en encontrarse. Reorganizamos tu rack y tu cableado, identificamos cada conexión y dejamos todo preparado para el mantenimiento futuro.",
+      "when": ["Tu rack es un enredo de cables y nadie sabe qué conecta qué", "Vas a ampliar la red y necesitas orden previo", "Cambiaron de personal y no hay documentación de la red", "Quieres que las fallas se resuelvan más rápido"],
+      "includes": ["Revisión y reorganización del rack", "Peinado y rotulado de cables", "Identificación de puntos y equipos", "Registro básico de cómo quedó la conexión"],
+      "faq": [
+        {"q": "¿Interrumpe el servicio de la red?", "a": "Puede requerir cortes breves. Lo coordinamos en un horario que afecte lo menos posible."},
+        {"q": "¿Trabajan con racks pequeños de oficina?", "a": "Sí, tanto racks pequeños de pared como armarios más grandes."}
+      ],
+      "related": ["cableado-estructurado", "configuracion-de-routers-y-switches", "planes-de-soporte-tecnico-para-empresas"], "cats": []
+    },
+
+    {
+      "slug": "instalacion-de-camaras-de-seguridad", "group": "seguridad",
+      "name": "Instalación de cámaras de seguridad",
+      "short": "Sistemas CCTV para el interior y exterior de tu propiedad.",
+      "h1": "Instalación de cámaras de seguridad en Medellín",
+      "title": "Instalación de cámaras de seguridad en Medellín",
+      "desc": "Instalación de cámaras de seguridad y sistemas CCTV para casas, locales y empresas en Medellín y el Valle de Aburrá. Cotiza por WhatsApp.",
+      "intro": "Instalamos sistemas de cámaras de seguridad para casas, locales y empresas. Definimos contigo qué zonas cubrir, instalamos las cámaras y el grabador, y dejamos el sistema funcionando.",
+      "when": ["Quieres vigilar la entrada, el parqueadero o el patio", "Tienes un local comercial y necesitas supervisar la operación", "Quieres revisar grabaciones si ocurre un incidente", "Necesitas ampliar un sistema de cámaras que ya tienes"],
+      "includes": ["Visita para definir ubicación y cobertura de las cámaras", "Instalación de cámaras, cableado y grabador", "Configuración de grabación", "Explicación de cómo revisar las imágenes"],
+      "faq": [
+        {"q": "¿Cuántas cámaras necesito?", "a": "Depende de las zonas que quieras cubrir. En la visita lo definimos contigo y te damos una cotización."},
+        {"q": "¿Puedo ver las cámaras desde el celular?", "a": "Sí. Configuramos el acceso remoto para que las veas desde tu celular. Más detalles en nuestro servicio de configuración de cámaras."}
+      ],
+      "related": ["configuracion-de-camaras-y-acceso-remoto", "cableado-estructurado", "instalacion-de-redes"], "cats": []
+    },
+    {
+      "slug": "configuracion-de-camaras-y-acceso-remoto", "group": "seguridad",
+      "name": "Configuración de cámaras y acceso remoto",
+      "short": "Monitorea tus cámaras desde el celular, estés donde estés.",
+      "h1": "Configuración de cámaras y acceso remoto en Medellín",
+      "title": "Configuración de cámaras y acceso remoto | JMSYSTEMS",
+      "desc": "Configuramos tus cámaras de seguridad para verlas desde el celular y revisar grabaciones desde cualquier lugar. Medellín y Valle de Aburrá.",
+      "intro": "Tener cámaras instaladas no sirve de mucho si no puedes verlas cuando las necesitas. Configuramos tu sistema para que puedas ver las imágenes en vivo y las grabaciones desde tu celular, estés en casa o de viaje.",
+      "when": ["Ya tienes cámaras pero solo se ven en el monitor del grabador", "Quieres vigilar tu negocio cuando no estás", "Cambiaste de router o de proveedor y perdiste el acceso remoto", "Necesitas ajustar grabación, calidad de imagen o almacenamiento"],
+      "includes": ["Conexión del grabador a internet", "Instalación y configuración de la aplicación en tu celular", "Ajuste de grabación y almacenamiento", "Prueba de acceso desde fuera de tu red"],
+      "faq": [
+        {"q": "¿Funciona con cámaras que ya instalé?", "a": "En la mayoría de casos sí. Escríbenos la marca y el modelo del grabador y te confirmamos."},
+        {"q": "¿Es seguro ver las cámaras por internet?", "a": "Configuramos contraseñas robustas y desactivamos accesos innecesarios para reducir riesgos."}
+      ],
+      "related": ["instalacion-de-camaras-de-seguridad", "configuracion-de-routers-y-switches", "soporte-tecnico-remoto"], "cats": []
+    },
+
+    {
+      "slug": "venta-de-computadores-y-componentes", "group": "venta",
+      "name": "Venta de computadores y componentes",
+      "short": "Equipos nuevos y repotenciados, con garantía.",
+      "h1": "Venta de computadores y componentes en Medellín",
+      "title": "Venta de computadores y componentes en Medellín",
+      "desc": "Compra computadores nuevos y repotenciados y componentes en Medellín, con garantía y envíos a toda Colombia. Cotiza por WhatsApp.",
+      "intro": "Vendemos computadores nuevos y repotenciados y los componentes para mejorarlos. Te asesoramos para que compres lo que realmente necesitas, y te acompañamos después con soporte técnico.",
+      "when": ["Necesitas un portátil para estudiar, trabajar o tu negocio", "Quieres equipar varios puestos de oficina", "Buscas un SSD o memoria RAM para mejorar tu equipo", "Prefieres comprar donde también te puedan dar soporte"],
+      "includes": ["Asesoría para elegir el equipo según tu uso", "Garantía desde 3 meses según el producto", "Envíos a toda Colombia", "Soporte técnico después de la compra"],
+      "faq": [
+        {"q": "¿Qué formas de pago aceptan?", "a": "Aceptamos transferencia y efectivo."},
+        {"q": "¿Los precios del catálogo son finales?", "a": "Son precios de referencia. Pueden variar según disponibilidad, por eso confirmamos el valor final por WhatsApp."}
+      ],
+      "related": ["asesoria-tecnologica-para-hogares-y-empresas", "instalacion-de-ssd-y-ampliacion-de-ram", "venta-de-accesorios-tecnologicos"], "cats": ["computadores"]
+    },
+    {
+      "slug": "venta-de-accesorios-tecnologicos", "group": "venta",
+      "name": "Venta de accesorios tecnológicos",
+      "short": "Todo lo que necesitas para tu equipo, en un solo lugar.",
+      "h1": "Venta de accesorios tecnológicos en Medellín",
+      "title": "Venta de accesorios tecnológicos en Medellín",
+      "desc": "Teclados, mouse, combos y bases refrigerantes en Medellín con envíos a toda Colombia y garantía desde 3 meses. Cotiza por WhatsApp.",
+      "intro": "Teclados, mouse, combos y bases refrigerantes para completar tu equipo, a precios claros y con garantía. Si no sabes cuál elegir, te orientamos según el uso que le vas a dar.",
+      "when": ["Tu teclado o mouse dejó de funcionar", "Quieres un escritorio sin cables", "Tu portátil se calienta y necesitas una base refrigerante", "Estás equipando una oficina con varios puestos"],
+      "includes": ["Catálogo con precios de referencia", "Garantía desde 3 meses según el producto", "Envíos a toda Colombia", "Cotización por cantidad para empresas"],
+      "faq": [
+        {"q": "¿Hacen envíos?", "a": "Sí, enviamos accesorios a toda Colombia. Confirmamos disponibilidad y tiempo de entrega por WhatsApp."},
+        {"q": "¿Puedo reservar un producto?", "a": "Escríbenos con la referencia que te interesa y te confirmamos disponibilidad y cómo apartarlo."}
+      ],
+      "related": ["venta-de-computadores-y-componentes", "asesoria-tecnologica-para-hogares-y-empresas", "soporte-tecnico-presencial"], "cats": ["teclados", "mouse", "combos", "soportes-proteccion"]
+    },
+    {
+      "slug": "asesoria-tecnologica-para-hogares-y-empresas", "group": "venta",
+      "name": "Asesoría tecnológica para hogares y empresas",
+      "short": "Te orientamos antes de comprar o migrar tu infraestructura.",
+      "h1": "Asesoría tecnológica para hogares y empresas en Medellín",
+      "title": "Asesoría tecnológica para hogares y empresas",
+      "desc": "Te asesoramos antes de comprar equipos o renovar la tecnología de tu casa o empresa en Medellín. Evita gastar de más. Cotiza por WhatsApp.",
+      "intro": "Antes de comprar un equipo o de renovar la tecnología de tu negocio, conviene una opinión técnica independiente. Te ayudamos a decidir qué necesitas, qué puedes aprovechar de lo que ya tienes y en qué vale la pena invertir.",
+      "when": ["Vas a comprar un computador y no sabes cuál elegir", "Quieres renovar los equipos de tu oficina", "Necesitas ordenar la red, las cámaras o los equipos de tu negocio", "Quieres saber si reparar o reemplazar un equipo"],
+      "includes": ["Conversación sobre tus necesidades y presupuesto", "Recomendación de equipos y servicios", "Evaluación de lo que ya tienes", "Plan de pasos y prioridades"],
+      "faq": [
+        {"q": "¿La asesoría tiene costo?", "a": "Escríbenos y te contamos según lo que necesites: una consulta puntual por WhatsApp o una visita para revisar tu infraestructura."},
+        {"q": "¿Asesoran a pequeños negocios?", "a": "Sí. Trabajamos con hogares, emprendedores y empresas de distintos tamaños."}
+      ],
+      "related": ["planes-de-soporte-tecnico-para-empresas", "venta-de-computadores-y-componentes", "instalacion-de-redes"], "cats": ["computadores"]
+    },
+    {
+      "slug": "planes-de-soporte-tecnico-para-empresas", "group": "venta",
+      "name": "Planes de soporte técnico para empresas",
+      "short": "Soporte continuo mensual, adaptado al tamaño de tu negocio.",
+      "h1": "Planes de soporte técnico para empresas en Medellín",
+      "title": "Planes de soporte técnico para empresas en Medellín",
+      "desc": "Planes mensuales de soporte técnico para empresas en Medellín y el Valle de Aburrá: atención presencial y remota, adaptados a tu negocio.",
+      "intro": "Si tu empresa depende de sus computadores, red y cámaras, esperar a que algo falle sale caro. Un plan de soporte mensual te da un técnico de confianza que conoce tu infraestructura y responde cuando lo necesitas.",
+      "when": ["Tu equipo de trabajo depende de computadores todos los días", "No tienes un área de sistemas propia", "Quieres prevenir fallas con mantenimiento periódico", "Necesitas un solo contacto para todos los temas de tecnología"],
+      "includes": ["Soporte técnico remoto y presencial", "Mantenimientos periódicos acordados", "Conocimiento de tu infraestructura", "Plan adaptado al tamaño de tu negocio"],
+      "faq": [
+        {"q": "¿Cuánto cuesta un plan mensual?", "a": "Depende de la cantidad de equipos y de lo que necesites incluir. Escríbenos con una descripción de tu empresa y te enviamos una propuesta."},
+        {"q": "¿Atienden empresas fuera de Medellín?", "a": "Sí, en el Valle de Aburrá y, con servicio agendado, en el Oriente antioqueño."}
+      ],
+      "related": ["asesoria-tecnologica-para-hogares-y-empresas", "mantenimiento-preventivo", "soporte-tecnico-remoto"], "cats": ["combos"]
+    }
+  ]
+}

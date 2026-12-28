@@ -1,0 +1,328 @@
+[
+  {
+    "cat": "computadores", "tag": "ASUS", "featured": true,
+    "name": "ASUS Vivobook 15 X1502VA – Intel Core i7",
+    "desc": "Potencia y velocidad para llevar tu productividad al siguiente nivel. Equipado con procesador Intel Core i7-13620H, 16 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,6\", es ideal para profesionales, estudiantes y usuarios que necesitan un equipo ágil para trabajar, estudiar y ejecutar múltiples aplicaciones.",
+    "specs": ["Intel Core i7-13620H", "16 GB RAM", "SSD 512 GB", "15,6\""],
+    "price": 2699000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791837710/6cb68d28-5f4d-4db9-a835-ce1a3f2a2cd7-1___3d0458c16a19c19e7660c620907a7dc9.webp"
+  },
+  {
+    "cat": "computadores", "tag": "ASUS",
+    "name": "ASUS Vivobook 15 X1504VA – Intel Core 5 Touch",
+    "desc": "Productividad, rendimiento y comodidad en un solo equipo. Cuenta con procesador Intel Core 5 120U, 16 GB de RAM, almacenamiento SSD de 512 GB y pantalla táctil de 15,6\" Full HD, ideal para trabajar, estudiar y realizar múltiples tareas con fluidez y disfrutar de una experiencia más interactiva.",
+    "specs": ["Intel Core 5 120U", "16 GB RAM", "SSD 512 GB", "15,6\" táctil Full HD"],
+    "price": 2400000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791835952/asus2.webp"
+  },
+  {
+    "cat": "computadores", "tag": "ASUS",
+    "name": "ASUS Vivobook 15 X1504VA – Intel Core i5",
+    "desc": "Un equipo versátil para estudiar, trabajar y disfrutar de tus aplicaciones favoritas. Equipado con procesador Intel Core i5-1334U, 12 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,6\", ofrece un buen equilibrio entre rendimiento, velocidad y comodidad para tus actividades diarias.",
+    "specs": ["Intel Core i5-1334U", "12 GB RAM", "SSD 512 GB", "15,6\""],
+    "price": 2000000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791836142/image-undefined--0.webp"
+  },
+  {
+    "cat": "computadores", "tag": "ASUS",
+    "name": "ASUS Vivobook 15 X1504VA – Intel Core i5 Full HD",
+    "desc": "Trabaja y estudia con eficiencia gracias a un equipo diseñado para acompañarte en tus actividades diarias. Cuenta con procesador Intel Core i5-1334U, 12 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,6\" Full HD, que ofrece imágenes nítidas y una experiencia visual cómoda.",
+    "specs": ["Intel Core i5-1334U", "12 GB RAM", "SSD 512 GB", "15,6\" Full HD"],
+    "price": 2100000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791837522/image-undefined--0-.webp"
+  },
+  {
+    "cat": "computadores", "tag": "ASUS",
+    "name": "ASUS Vivobook 16 X1605VA – Intel Core i5",
+    "desc": "Potencia y amplio almacenamiento para trabajar, estudiar y disfrutar de tus proyectos. Equipado con procesador Intel Core i5-13420H, 16 GB de RAM, almacenamiento SSD de 1 TB y pantalla de 16\", ofrece un excelente equilibrio entre rendimiento, velocidad y espacio para tus archivos y aplicaciones.",
+    "specs": ["Intel Core i5-13420H", "16 GB RAM", "SSD 1 TB", "16\""],
+    "price": 2450000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1796217196/image-0-asus.webp"
+  },
+  {
+    "cat": "computadores", "tag": "Dell", "featured": true,
+    "name": "Dell Pro 15 PV15250 – Intel Core i5",
+    "desc": "Ideal para profesionales, estudiantes y empresas que buscan productividad y eficiencia. Cuenta con procesador Intel Core i5-1334U, 8 GB de RAM, almacenamiento SSD de 512 GB, pantalla de 15,6\" y Windows 11 Pro. Disfruta de un equipo práctico y confiable para tus tareas diarias.",
+    "specs": ["Intel Core i5-1334U", "8 GB RAM", "SSD 512 GB", "15,6\"", "Windows 11 Pro"],
+    "price": 2200000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791835034/w_1036_h_832_f_webp_fit_contain_q_85.webp"
+  },
+  {
+    "cat": "computadores", "tag": "Dell",
+    "name": "Dell Pro 15 PV15250 – Intel Core i7",
+    "desc": "Rendimiento, productividad y confiabilidad para el trabajo y los negocios. Equipado con procesador Intel Core i7-1355U, 16 GB de RAM, almacenamiento SSD de 512 GB, pantalla de 15,6\" y Windows 11 Pro. Ideal para profesionales y empresas que buscan eficiencia y un equipo preparado para sus tareas diarias.",
+    "specs": ["Intel Core i7-1355U", "16 GB RAM", "SSD 512 GB", "15,6\"", "Windows 11 Pro"],
+    "price": 3000000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791835034/w_1036_h_832_f_webp_fit_contain_q_85.webp"
+  },
+  {
+    "cat": "computadores", "tag": "HP",
+    "name": "HP 15-FD0260LA – Intel Core 5",
+    "desc": "Un equipo práctico y eficiente para estudiar, trabajar y disfrutar de tus aplicaciones favoritas. Cuenta con procesador Intel Core 5 120U, 16 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,6\". Ideal para tus tareas diarias, con rapidez y buen rendimiento.",
+    "specs": ["Intel Core 5 120U", "16 GB RAM", "SSD 512 GB", "15,6\""],
+    "price": 2300000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791912739/hpa.webp"
+  },
+  {
+    "cat": "computadores", "tag": "HP",
+    "name": "HP 15-FD0354LA – Intel Core 5",
+    "desc": "Disfruta de un excelente rendimiento para trabajar, estudiar y realizar múltiples tareas. Equipado con procesador Intel Core 5 120U, 24 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,6\" Full HD, ofrece velocidad, fluidez y una experiencia visual nítida para tu día a día.",
+    "specs": ["Intel Core 5 120U", "24 GB RAM", "SSD 512 GB", "15,6\" Full HD"],
+    "price": 2400000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791912739/hpa.webp"
+  },
+  {
+    "cat": "computadores", "tag": "HP",
+    "name": "HP 240R G10 – Intel Core 5",
+    "desc": "Potencia, movilidad y productividad para tu día a día. Cuenta con procesador Intel Core 5 120U, 16 GB de RAM, almacenamiento SSD de 512 GB, pantalla de 14\" y Windows 11 Pro. Ideal para profesionales, estudiantes y empresas que buscan rendimiento y eficiencia en un equipo compacto.",
+    "specs": ["Intel Core 5 120U", "16 GB RAM", "SSD 512 GB", "14\"", "Windows 11 Pro"],
+    "price": 2700000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791574928/52894.webp"
+  },
+  {
+    "cat": "computadores", "tag": "Lenovo",
+    "name": "Lenovo IdeaPad 3 15IRH10 – Intel Core i7",
+    "desc": "Potencia y rendimiento para llevar tu productividad al siguiente nivel. Equipado con procesador Intel Core i7-13620H, 24 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,3\". Ideal para profesionales, estudiantes y usuarios que necesitan velocidad y fluidez para trabajar con múltiples aplicaciones y realizar sus proyectos.",
+    "specs": ["Intel Core i7-13620H", "24 GB RAM", "SSD 512 GB", "15,3\""],
+    "price": 2959000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791573996/D_NQ_NP_2X_858754-MLA99510047754_112025-F.webp"
+  },
+  {
+    "cat": "computadores", "tag": "Lenovo",
+    "name": "Lenovo IdeaPad Slim 3 15IRH10 – Intel Core i5",
+    "desc": "Potencia y eficiencia para acompañarte en tus actividades diarias. Equipado con procesador Intel Core i5-13420H, 24 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,3\". Ideal para trabajar, estudiar y ejecutar múltiples aplicaciones con fluidez, ofreciendo un excelente equilibrio entre rendimiento y productividad.",
+    "specs": ["Intel Core i5-13420H", "24 GB RAM", "SSD 512 GB", "15,3\""],
+    "price": 2699900,
+    "img": "/assets/img/productos/d_nq_np_2x_664037-mla91259646976_092025-f.webp"
+  },
+  {
+    "cat": "computadores", "tag": "Lenovo", "featured": true,
+    "name": "Lenovo IdeaPad Slim 3 15IRU8 – Intel Core i3",
+    "desc": "Ideal para estudiar, trabajar y realizar tus tareas diarias con eficiencia. Equipado con procesador Intel Core i3-1315U, 8 GB de RAM, almacenamiento SSD de 512 GB y pantalla de 15,6\", ofrece un buen equilibrio entre rendimiento, velocidad y practicidad.",
+    "specs": ["Intel Core i3-1315U", "8 GB RAM", "SSD 512 GB", "15,6\""],
+    "price": 1600000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791574522/portatil-lenovo-ideapad-slim-3-15iru8-core-i3-1315u-8gb-ddr5-512gb-ssd-156-fhd.webp"
+  },
+  {
+    "cat": "computadores", "tag": "Lenovo",
+    "name": "Lenovo V14 G5 IRL – Intel Core i5",
+    "desc": "Rendimiento y practicidad en un diseño compacto, ideal para el trabajo y el estudio. Cuenta con procesador Intel Core i5-13420H, 8 GB de RAM DDR5, almacenamiento SSD de 512 GB y pantalla de 14\". Su tamaño facilita el transporte, mientras que su configuración ofrece velocidad y eficiencia para tus tareas diarias.",
+    "specs": ["Intel Core i5-13420H", "8 GB RAM DDR5", "SSD 512 GB", "14\""],
+    "price": 2200000,
+    "img": "/assets/img/productos/image-0.webp"
+  },
+
+  {
+    "cat": "teclados", "tag": "Alámbrico",
+    "name": "Teclado Alámbrico Weibo FC-530 – USB",
+    "desc": "Una opción práctica y funcional para tus actividades diarias. El teclado Weibo FC-530 cuenta con conexión USB alámbrica, ideal para escribir, trabajar, estudiar y realizar tareas de oficina con facilidad. Su diseño sencillo permite integrarlo fácilmente a tu computador de escritorio o portátil compatible.",
+    "price": 30000,
+    "img": "/assets/img/productos/d_nq_np_2x_905853-mco92594745343_092025-f.webp"
+  },
+  {
+    "cat": "teclados", "tag": "Alámbrico",
+    "name": "Teclado Genius KB-100 – USB Negro",
+    "desc": "Practicidad y comodidad para tus tareas diarias. El teclado Genius KB-100 cuenta con conexión USB alámbrica y diseño clásico en color negro, ideal para trabajar, estudiar y realizar actividades de oficina. Una opción funcional y confiable para complementar tu computador en casa o en la empresa.",
+    "price": 41000,
+    "img": "/assets/img/productos/teclado-genius-usb-smart-kb-100-negro-con-letra-n-2-.webp"
+  },
+  {
+    "cat": "teclados", "tag": "Inalámbrico",
+    "name": "Teclado Genius KB-7123 – Inalámbrico Ergonómico con Reposamanos",
+    "desc": "Disfruta de mayor comodidad durante tus jornadas de trabajo con el teclado inalámbrico Genius KB-7123. Su diseño ergonómico con reposamanos favorece una posición más cómoda al escribir, mientras que su conexión inalámbrica ayuda a mantener tu escritorio organizado y libre de cables. Ideal para el hogar y la oficina.",
+    "price": 63000,
+    "img": "/assets/img/productos/d_nq_np_2x_802570-mco97383943288_112025-f.webp"
+  },
+  {
+    "cat": "teclados", "tag": "Inalámbrico",
+    "name": "Teclado Inalámbrico Iconnex KB-W053 – Negro",
+    "desc": "Disfruta de comodidad y libertad de movimiento con el teclado inalámbrico Iconnex KB-W053. Su diseño en color negro combina fácilmente con cualquier espacio de trabajo y permite escribir sin cables, ideal para estudiar, trabajar o realizar tus tareas diarias en casa o en la oficina.",
+    "price": 40000,
+    "img": "/assets/img/productos/d_nq_np_2x_855939-mla101685563294_122025-f.webp"
+  },
+  {
+    "cat": "teclados", "tag": "Alámbrico",
+    "name": "Teclado Jaltech JKB-39U / AL-KB39 – USB Negro",
+    "desc": "Práctico y funcional para tus actividades diarias. Este teclado alámbrico de Jaltech cuenta con conexión USB y diseño clásico en color negro, ideal para trabajar, estudiar y realizar tareas de oficina. Una opción sencilla y versátil para complementar tu computador en casa o en el trabajo.",
+    "price": 27000,
+    "img": "/assets/img/productos/teclado-jalatec-jkb-39u1-40949ab0a26e13832716358610778400-640-0.webp"
+  },
+  {
+    "cat": "teclados", "tag": "Alámbrico",
+    "name": "Teclado Logitech K120 – Alámbrico USB Negro",
+    "desc": "Trabaja y estudia con comodidad gracias al teclado Logitech K120. Su diseño resistente, distribución de teclas de tamaño estándar y conexión USB permiten una escritura cómoda y sencilla para tus actividades diarias. Ideal para el hogar, la oficina o cualquier espacio de trabajo.",
+    "price": 58000,
+    "img": "/assets/img/productos/w-1200-h-1200-fit-pad.webp"
+  },
+
+  {
+    "cat": "mouse", "tag": "Alámbrico",
+    "name": "Mouse Alámbrico Vertical Ergonómico – Negro",
+    "desc": "Disfruta de mayor comodidad y control durante tus jornadas de trabajo. Este mouse vertical ergonómico cuenta con conexión alámbrica y diseño pensado para favorecer una posición más natural de la mano durante su uso. Ideal para trabajar, estudiar y realizar tareas diarias en el hogar o la oficina.",
+    "price": 45000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791840605/4085-2.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Inalámbrico",
+    "name": "Mouse Basik Tech – Inalámbrico Negro",
+    "desc": "Disfruta de una experiencia práctica y cómoda con el mouse inalámbrico Basik Tech. Su diseño en color negro combina fácilmente con cualquier computador y espacio de trabajo, mientras que su conexión inalámbrica te brinda mayor libertad de movimiento. Ideal para estudiar, trabajar y realizar tus tareas diarias en casa o en la oficina.",
+    "price": 25000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791841897/2146134-800-auto.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Alámbrico",
+    "name": "Mouse Gamer Tech GM1093 – Alámbrico con Iluminación RGB",
+    "desc": "Dale estilo y precisión a tus partidas con el mouse Gamer Tech GM1093. Su conexión alámbrica ofrece una respuesta estable, mientras que su iluminación RGB aporta un toque gamer a tu espacio. Ideal para disfrutar de tus videojuegos favoritos y realizar tus tareas diarias con comodidad.",
+    "price": 49000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791840748/32568667-800-auto.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Alámbrico",
+    "name": "Mouse Genius DX-101 – Alámbrico USB Negro",
+    "desc": "Practicidad y precisión para tus tareas diarias. El mouse Genius DX-101 cuenta con conexión USB alámbrica y un diseño cómodo en color negro, ideal para trabajar, estudiar y navegar por internet. Su instalación sencilla permite conectarlo y comenzar a utilizarlo fácilmente en computadores compatibles.",
+    "price": 25000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791841262/PIC_2025010707_c40c73948.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Alámbrico",
+    "name": "Mouse Genius DX-120 – Alámbrico USB Rojo",
+    "desc": "Dale un toque de color a tu espacio de trabajo con el mouse Genius DX-120. Su diseño en color rojo, conexión USB alámbrica y manejo práctico lo convierten en una excelente opción para trabajar, estudiar y navegar por internet. Fácil de conectar y utilizar, es ideal para el hogar y la oficina.",
+    "price": 29000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791841390/31010105104_Mouse_Genius_Al%C3%A1mbrico_DX-120_Rojo.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Inalámbrico",
+    "name": "Mouse Genius Ergo 8200S – Inalámbrico Ergonómico Negro",
+    "desc": "Disfruta de comodidad y libertad de movimiento con el mouse inalámbrico Genius Ergo 8200S. Su diseño ergonómico está pensado para ofrecer un agarre cómodo durante tus jornadas de trabajo o estudio. Ideal para el hogar y la oficina, ayuda a mantener tu escritorio organizado y libre de cables.",
+    "price": 67000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791841538/ERGO1.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Inalámbrico", "featured": true,
+    "name": "Mouse Logitech M170 – Inalámbrico Negro",
+    "desc": "Disfruta de comodidad y libertad de movimiento con el Logitech M170. Su diseño compacto y conexión inalámbrica de 2,4 GHz permiten trabajar, estudiar y navegar por internet sin cables que estorben. Fácil de utilizar, es ideal para el hogar, la oficina o para llevar contigo a cualquier lugar.",
+    "price": 53000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791842021/581411-800-auto.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Inalámbrico",
+    "name": "Mouse Logitech M185 – Inalámbrico Gris",
+    "desc": "Disfruta de comodidad y libertad de movimiento con el Logitech M185. Su diseño compacto y ergonómico facilita el uso diario, mientras que su conexión inalámbrica ofrece un espacio de trabajo más organizado y sin cables. Ideal para trabajar, estudiar y navegar por internet en casa o en la oficina.",
+    "price": 65000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791841665/D_NQ_NP_2X_670018-MLU72641121599_112023-F.webp"
+  },
+  {
+    "cat": "mouse", "tag": "Alámbrico",
+    "name": "Mouse Logitech M90 – Alámbrico USB Gris",
+    "desc": "Sencillo, práctico y confiable para tus actividades diarias. El Logitech M90 cuenta con conexión USB alámbrica y diseño ambidiestro que permite utilizarlo cómodamente con ambas manos. Ideal para trabajar, estudiar y navegar por internet, ofreciendo un control preciso y una instalación fácil, sin necesidad de configuraciones complicadas.",
+    "price": 34000,
+    "img": ""
+  },
+  {
+    "cat": "mouse", "tag": "Inalámbrico",
+    "name": "Mouse Sunjoy WM-107 – Inalámbrico Negro 2.4 GHz",
+    "desc": "Trabaja y estudia con mayor comodidad gracias al mouse inalámbrico Sunjoy WM-107. Su conexión de 2.4 GHz permite disfrutar de libertad de movimiento sin cables, mientras que su diseño compacto en color negro combina fácilmente con cualquier espacio de trabajo. Ideal para el hogar, la oficina o el estudio.",
+    "price": 40000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791841791/mouse-inalambrico-dual-wiwu-wm107-recargable-bluetooth-y-usb-negro.webp"
+  },
+
+  {
+    "cat": "combos", "tag": "Inalámbrico",
+    "name": "Combo Genius LuxeMate Q8000 – Teclado y Mouse Inalámbricos Blanco",
+    "desc": "Dale un estilo moderno y elegante a tu escritorio con el combo Genius LuxeMate Q8000. Incluye teclado y mouse inalámbricos en color blanco, ideales para trabajar, estudiar y realizar tus actividades diarias con mayor comodidad y libertad de movimiento. Su diseño práctico ayuda a mantener tu espacio de trabajo organizado y libre de cables.",
+    "price": 104000,
+    "img": "/assets/img/productos/luxemate3.webp"
+  },
+  {
+    "cat": "combos", "tag": "Inalámbrico", "featured": true,
+    "name": "Combo Logitech MK270 – Teclado y Mouse Inalámbricos",
+    "desc": "Disfruta de comodidad y productividad con el combo Logitech MK270. Incluye teclado de tamaño completo con teclado numérico y mouse inalámbrico compacto, ideales para trabajar, estudiar y realizar tus tareas diarias. Su conexión inalámbrica de 2,4 GHz ofrece libertad de movimiento y un escritorio más organizado.",
+    "price": 128000,
+    "img": "/assets/img/productos/combo-teclado-mk270-1-1-.webp"
+  },
+  {
+    "cat": "combos", "tag": "Alámbrico",
+    "name": "Combo Gamer GT300C – Teclado y Mouse Alámbricos",
+    "desc": "Equipa tu espacio de juego con el combo gamer GT300C. Incluye teclado y mouse alámbricos, ideales para disfrutar de tus videojuegos favoritos y realizar tus tareas diarias. Una opción práctica para quienes buscan comodidad y control en un solo paquete.",
+    "price": 90000,
+    "img": "/assets/img/productos/combo-usb-teclado-y-mouse-gamer-t.-gt300c_10907_gt300c_1.webp"
+  },
+  {
+    "cat": "combos", "tag": "Alámbrico",
+    "name": "Combo Genius KM-100SE – Teclado y Mouse Alámbricos USB",
+    "desc": "Equipa tu computador con la practicidad y confiabilidad de Genius. Este combo incluye teclado y mouse alámbricos con conexión USB, ideales para trabajar, estudiar y realizar tus tareas diarias. Su diseño clásico en color negro combina fácilmente con cualquier espacio de trabajo, ya sea en casa o en la oficina.",
+    "price": 55000,
+    "img": "/assets/img/productos/pic_2025021127_1ec475101.webp"
+  },
+  {
+    "cat": "combos", "tag": "Alámbrico",
+    "name": "Combo Genius KM-160 – Teclado y Mouse USB Negro",
+    "desc": "Practicidad y comodidad para tu espacio de trabajo. Este combo de Genius incluye teclado y mouse alámbricos con conexión USB, ideales para trabajar, estudiar y realizar tus tareas diarias. Su diseño clásico en color negro combina fácilmente con cualquier computador de escritorio o portátil compatible.",
+    "price": 59000,
+    "img": "/assets/img/productos/pic_2025010235_dd6e54119.webp"
+  },
+  {
+    "cat": "combos", "tag": "Inalámbrico",
+    "name": "Combo Genius KM-8101 – Teclado y Mouse Inalámbricos con Tecla AI Copilot",
+    "desc": "Optimiza tu espacio de trabajo con este práctico combo inalámbrico de Genius. Incluye teclado y mouse en color negro, con conexión inalámbrica para mayor comodidad y libertad de movimiento. Su tecla dedicada a Microsoft Copilot facilita el acceso a funciones de inteligencia artificial compatibles, ayudándote a mejorar tu productividad en tus tareas diarias.",
+    "price": 80000,
+    "img": "/assets/img/productos/pic_2026050428_78cf01049.webp"
+  },
+  {
+    "cat": "combos", "tag": "Alámbrico",
+    "name": "Combo H-8810 – Teclado y Mouse Alámbricos USB",
+    "desc": "Completa tu equipo con este práctico combo de teclado y mouse alámbricos con conexión USB. Su diseño en color negro ofrece un estilo clásico y versátil, ideal para estudiar, trabajar o realizar tus actividades diarias en casa o en la oficina.",
+    "price": 40000,
+    "img": "/assets/img/productos/d_nq_np_2x_737422-mco94020373185_102025-f.webp"
+  },
+  {
+    "cat": "combos", "tag": "Inalámbrico",
+    "name": "Combo Jedel WS681 – Teclado y Mouse Inalámbricos",
+    "desc": "Disfruta de mayor comodidad y libertad de movimiento con el combo Jedel WS681. Incluye teclado y mouse inalámbricos que ayudan a mantener tu escritorio organizado, sin cables que estorben. Ideal para trabajar, estudiar y realizar tus actividades diarias en casa o en la oficina.",
+    "price": 80000,
+    "img": "/assets/img/productos/d_nq_np_2x_914532-mco89888484776_082025-f.webp"
+  },
+  {
+    "cat": "combos", "tag": "Inalámbrico",
+    "name": "Combo K06 – Teclado y Mouse Inalámbricos Blanco, Estilo Mac",
+    "desc": "Dale un toque moderno y elegante a tu escritorio con este combo de teclado y mouse inalámbricos en color blanco, con diseño inspirado en el estilo Mac. Ideal para trabajar, estudiar o disfrutar de tus actividades diarias con mayor comodidad y libertad de movimiento, manteniendo un espacio limpio y organizado.",
+    "price": 80000,
+    "img": "/assets/img/productos/combo-teclado-y-mouse-inalambrico-ultra-delgado-k-06-blanco-3-.webp"
+  },
+  {
+    "cat": "combos", "tag": "Inalámbrico",
+    "name": "Combo Logitech MK295 – Teclado y Mouse Inalámbricos Silenciosos",
+    "desc": "Trabaja con mayor comodidad y menos ruido con el combo Logitech MK295. Incluye teclado y mouse inalámbricos con tecnología SilentTouch, diseñada para reducir significativamente el ruido al escribir y hacer clic. Su diseño práctico y conexión inalámbrica lo convierten en una excelente opción para el hogar y la oficina.",
+    "price": 154000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791838982/w_1200_h_1200_fit_pad_1.webp"
+  },
+
+  {
+    "cat": "soportes-proteccion", "tag": "", "featured": true,
+    "name": "Base Refrigerante Jaltech H9 – 6 Coolers con LED",
+    "desc": "Mantén tu portátil mejor ventilado mientras trabajas, estudias o juegas. La base refrigerante Jaltech H9 cuenta con 6 ventiladores, iluminación LED y diseño reclinable para ajustar la inclinación según tu comodidad. Una solución práctica que combina refrigeración, ergonomía y estilo para tu espacio de trabajo.",
+    "price": 70000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791838120/BASE-REFRIGERANTE-H9_11111_H9-_1.webp"
+  },
+  {
+    "cat": "soportes-proteccion", "tag": "",
+    "name": "Base Refrigerante Jaltech N-18 – 1 Cooler Negra",
+    "desc": "Mejora la ventilación de tu portátil con la base refrigerante Jaltech N-18. Su diseño reclinable permite ajustar la inclinación del equipo para una postura más cómoda, mientras que su ventilador ayuda a favorecer la circulación de aire. Su acabado negro ofrece un estilo sencillo y práctico para estudiar, trabajar o disfrutar de tu contenido favorito.",
+    "price": 50000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791838542/BASE_REFRIGERANTE_ERGO_BLACK_10598_N18_1.webp"
+  },
+  {
+    "cat": "soportes-proteccion", "tag": "",
+    "name": "Base Refrigerante Jaltech N99 – Doble Cooler Reclinable",
+    "desc": "Mejora la comodidad y ventilación de tu portátil con la base refrigerante Jaltech N99. Cuenta con 2 ventiladores que ayudan a disipar el calor y un diseño reclinable que permite ajustar la inclinación para una postura más cómoda al trabajar, estudiar o jugar. Ideal para portátiles que requieren una mejor ventilación y ergonomía.",
+    "price": 59900,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791837942/BASE_REFRIGERANTE_N99_80005_N99_1.webp"
+  },
+  {
+    "cat": "soportes-proteccion", "tag": "",
+    "name": "Base Refrigerante Mobile H1 – 3 Coolers Negra",
+    "desc": "Mejora la ventilación de tu portátil y disfruta de mayor comodidad durante su uso. La base refrigerante Mobile H1 cuenta con 3 ventiladores, diseño reclinable y acabado negro, ideal para mantener una buena circulación de aire y ajustar la inclinación del equipo mientras trabajas, estudias o disfrutas de tu contenido favorito.",
+    "price": 60000,
+    "img": "https://res.cloudinary.com/kvejioxa/image/upload/c_limit,f_auto,q_auto,w_700/v1791838220/BASE-REFRIGERANTE-MOBILE3-1.webp"
+  }
+]

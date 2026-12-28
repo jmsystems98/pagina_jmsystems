@@ -1,0 +1,19 @@
+{
+  "name": "JMSYSTEMS",
+  "url": "https://jmsystemscolombia.netlify.app",
+  "tagline": "Soporte confiable, tecnología real.",
+  "phone": "+573105996075",
+  "phoneDisplay": "+57 310 599 6075",
+  "wa": "573105996075",
+  "email": "",
+  "city": "Medellín",
+  "region": "Antioquia",
+  "country": "CO",
+  "hours": "Lunes a viernes, de 8:00 a. m. a 5:00 p. m.",
+  "logo": "/assets/img/logo.png",
+  "heroImage": "/assets/img/tecnico-onsite.webp",
+  "mapImage": "/assets/img/coverage-map.png",
+  "googleVerification": "CYVMDQl5UmcIMYJei6Q-1NeKgUOc5_ZbZch24Rkpl-Y",
+  "updated": "2026-12-22",
+  "social": []
+}

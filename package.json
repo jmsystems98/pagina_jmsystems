@@ -1,0 +1,12 @@
+{
+  "name": "jmsystems-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sitio estático de JMSYSTEMS (sin dependencias)",
+  "scripts": {
+    "build": "node build.js",
+    "audit": "node build.js && node audit.js",
+    "start": "node build.js && npx --yes serve dist"
+  },
+  "engines": { "node": ">=18" }
+}
