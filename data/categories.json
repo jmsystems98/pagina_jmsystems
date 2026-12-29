@@ -1,123 +1,254 @@
-[
-  {
-    "slug": "computadores",
-    "name": "Computadores",
-    "kicker": "Portátiles nuevos y repotenciados",
-    "h1": "Portátiles y computadores en Medellín",
-    "title": "Portátiles y computadores en Medellín | JMSYSTEMS",
-    "desc": "Compra portátiles ASUS, HP, Lenovo y Dell en Medellín. Precios de referencia, garantía desde 3 meses, cotización por WhatsApp y envíos a toda Colombia.",
-    "ogImage": "/assets/img/productos/laptop.webp",
-    "icon": "laptop",
-    "intro": "Elige entre portátiles ASUS, Dell, HP y Lenovo para estudiar, trabajar o llevar el negocio. Cada referencia muestra procesador, memoria, almacenamiento y pantalla, y el precio es de referencia: lo confirmamos contigo por WhatsApp junto con la disponibilidad y el tiempo de entrega. Vendemos en Medellín, el Valle de Aburrá y el Oriente antioqueño, y enviamos a toda Colombia.",
-    "guideTitle": "Cómo elegir tu computador",
-    "guide": [
-      ["Para estudiar y oficina", "Un procesador Core i3 o Core i5, 8 a 16 GB de RAM y un SSD de 512 GB cubren navegar, videollamadas, documentos y hojas de cálculo sin tropiezos."],
-      ["Para trabajar con varias aplicaciones a la vez", "Si abres muchas pestañas, programas de diseño o contabilidad al tiempo, busca 16 GB de RAM o más y un procesador Core i5 o Core i7."],
-      ["Pantalla y tamaño", "Las pantallas Full HD se ven más nítidas para leer y editar. Un portátil de 14\" pesa menos para llevarlo todos los días; uno de 15,6\" o 16\" da más espacio de trabajo."],
-      ["Sistema operativo", "Algunos equipos vienen con Windows 11 Pro, útil en empresas. Si necesitas instalación o configuración de programas, podemos hacerla como servicio adicional."]
-    ],
-    "faq": [
-      {"q": "¿Los computadores son nuevos o repotenciados?", "a": "Trabajamos equipos nuevos y repotenciados. Al cotizar por WhatsApp te confirmamos el estado exacto de la referencia que te interesa."},
-      {"q": "¿Qué garantía tienen los computadores?", "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te confirmamos el tiempo exacto al cotizar."},
-      {"q": "¿Hacen envíos de computadores fuera de Medellín?", "a": "Sí, enviamos a toda Colombia. Escríbenos para confirmar disponibilidad, costo y tiempo de entrega."},
-      {"q": "¿Puedo pagar por transferencia?", "a": "Sí. Aceptamos transferencia y efectivo."}
-    ],
-    "services": ["venta-de-computadores-y-componentes", "instalacion-de-ssd-y-ampliacion-de-ram", "formateo-e-instalacion-de-windows", "asesoria-tecnologica-para-hogares-y-empresas"]
-  },
-  {
-    "slug": "teclados",
-    "name": "Teclados",
-    "kicker": "Alámbricos e inalámbricos",
-    "h1": "Teclados en Medellín",
-    "title": "Teclados en Medellín: alámbricos e inalámbricos | JMSYSTEMS",
-    "desc": "Compra teclados USB e inalámbricos en Medellín: Genius, Logitech, Iconnex y más desde $27.000. Cotiza por WhatsApp y recibe en toda Colombia.",
-    "ogImage": "/assets/img/productos/portada-teclados.webp",
-    "icon": "keyboard",
-    "intro": "Teclados para la oficina, el estudio y el hogar, desde modelos USB sencillos hasta teclados inalámbricos ergonómicos con reposamanos. Compara las referencias, mira el precio de referencia y cotiza la que te guste por WhatsApp. Atendemos en Medellín y enviamos a toda Colombia.",
-    "guideTitle": "Cómo elegir tu teclado",
-    "guide": [
-      ["Alámbrico (USB)", "Se conecta y funciona sin pilas ni emparejamiento. Es la opción más económica y estable para un computador de escritorio."],
-      ["Inalámbrico", "Libera el escritorio de cables y sirve para usarlo a cierta distancia. Necesita pilas y un receptor USB."],
-      ["Ergonómico con reposamanos", "Si pasas muchas horas escribiendo, un reposamanos ayuda a mantener una postura más cómoda."],
-      ["Tamaño completo", "Los modelos de tamaño estándar incluyen teclado numérico, útil para contabilidad, inventarios y hojas de cálculo."]
-    ],
-    "faq": [
-      {"q": "¿Los teclados sirven para portátil y para computador de escritorio?", "a": "Sí. Los teclados USB e inalámbricos con receptor USB funcionan en portátiles y computadores de escritorio con puerto USB disponible."},
-      {"q": "¿Tienen garantía?", "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te la confirmamos al cotizar."},
-      {"q": "¿Hacen envíos?", "a": "Sí, enviamos accesorios a toda Colombia. Escríbenos por WhatsApp para confirmar disponibilidad y tiempo de entrega."}
-    ],
-    "services": ["venta-de-accesorios-tecnologicos", "asesoria-tecnologica-para-hogares-y-empresas", "soporte-tecnico-presencial"]
-  },
-  {
-    "slug": "mouse",
-    "name": "Mouse",
-    "kicker": "Alámbricos e inalámbricos",
-    "h1": "Mouse en Medellín",
-    "title": "Mouse en Medellín: alámbricos e inalámbricos | JMSYSTEMS",
-    "desc": "Mouse Logitech, Genius y más en Medellín desde $25.000: alámbricos, inalámbricos, ergonómicos y gamer. Cotiza por WhatsApp y recibe en toda Colombia.",
-    "ogImage": "/assets/img/productos/mouse.webp",
-    "icon": "mouse",
-    "intro": "Mouse para trabajar, estudiar y jugar: modelos USB básicos, inalámbricos de 2,4 GHz, ergonómicos y verticales, y opciones gamer con iluminación RGB. Compara referencias y precios de referencia y cotiza la que necesites por WhatsApp. Estamos en Medellín y enviamos a toda Colombia.",
-    "guideTitle": "Cómo elegir tu mouse",
-    "guide": [
-      ["Alámbrico", "Respuesta estable, sin pilas y a buen precio. Ideal para el escritorio fijo y para jugar."],
-      ["Inalámbrico 2,4 GHz", "Un receptor USB pequeño y movimiento libre de cables. Es práctico para portátiles y para llevar de un lado a otro."],
-      ["Ergonómico o vertical", "Pensado para una posición más natural de la mano. Ayuda cuando pasas muchas horas con el mouse."],
-      ["Gamer", "Suelen incluir iluminación RGB y una respuesta rápida. Si juegas a diario, un mouse alámbrico evita que se agoten las pilas en plena partida."]
-    ],
-    "faq": [
-      {"q": "¿Los mouse inalámbricos necesitan pilas?", "a": "La mayoría funciona con pilas y un receptor USB. Si buscas un modelo específico, te confirmamos por WhatsApp cómo funciona cada referencia."},
-      {"q": "¿Qué garantía tienen?", "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te la confirmamos al cotizar."},
-      {"q": "¿Puedo comprar varios para mi oficina?", "a": "Sí. Escríbenos con la cantidad que necesitas y te cotizamos."}
-    ],
-    "services": ["venta-de-accesorios-tecnologicos", "asesoria-tecnologica-para-hogares-y-empresas", "soporte-tecnico-presencial"]
-  },
-  {
-    "slug": "combos",
-    "name": "Combos teclado + mouse",
-    "kicker": "El dúo esencial",
-    "h1": "Combos de teclado y mouse en Medellín",
-    "title": "Combos de teclado y mouse en Medellín | JMSYSTEMS",
-    "desc": "Combos de teclado y mouse en Medellín desde $40.000: Logitech, Genius, inalámbricos y alámbricos. Cotiza por WhatsApp y recibe en toda Colombia.",
-    "ogImage": "/assets/img/productos/combo.webp",
-    "icon": "combo",
-    "intro": "Si vas a equipar un puesto de trabajo, un combo de teclado y mouse resuelve las dos piezas de una vez y suele salir más económico. Tenemos combos alámbricos USB, inalámbricos, silenciosos y gamer. Cotiza el que prefieras por WhatsApp; atendemos en Medellín y enviamos a toda Colombia.",
-    "guideTitle": "Cómo elegir tu combo",
-    "guide": [
-      ["Para la oficina", "Un combo alámbrico USB es económico y fácil de reponer cuando equipas varios puestos."],
-      ["Para un escritorio ordenado", "Los combos inalámbricos usan un solo receptor USB para los dos dispositivos y dejan el escritorio sin cables."],
-      ["Para espacios compartidos", "Los modelos con tecnología silenciosa reducen el ruido al escribir y hacer clic."],
-      ["Para jugar", "Los combos gamer incluyen diseño y teclas pensados para sesiones largas."]
-    ],
-    "faq": [
-      {"q": "¿Un combo inalámbrico usa uno o dos puertos USB?", "a": "Por lo general un solo receptor USB sirve para el teclado y el mouse del combo."},
-      {"q": "¿Tienen garantía?", "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te la confirmamos al cotizar."},
-      {"q": "¿Cotizan por cantidad para empresas?", "a": "Sí. Cuéntanos cuántos puestos necesitas y te preparamos una cotización por WhatsApp."}
-    ],
-    "services": ["venta-de-accesorios-tecnologicos", "planes-de-soporte-tecnico-para-empresas", "asesoria-tecnologica-para-hogares-y-empresas"]
-  },
-  {
-    "slug": "soportes-proteccion",
-    "name": "Bases refrigerantes",
-    "kicker": "Para portátil y PC",
-    "h1": "Bases refrigerantes para portátil en Medellín",
-    "title": "Bases refrigerantes para portátil en Medellín | JMSYSTEMS",
-    "desc": "Bases refrigerantes Jaltech y Mobile para portátil en Medellín desde $50.000: 1 a 6 coolers, reclinables y con LED. Cotiza por WhatsApp.",
-    "ogImage": "/assets/img/productos/base.webp",
-    "icon": "fan",
-    "intro": "Una base refrigerante mejora la circulación de aire bajo el portátil y lo deja en un ángulo más cómodo para escribir. Tenemos modelos de uno a seis ventiladores, algunos con iluminación LED. Cotiza la que necesites por WhatsApp; atendemos en Medellín y enviamos a toda Colombia.",
-    "guideTitle": "Cómo elegir tu base refrigerante",
-    "guide": [
-      ["Cantidad de ventiladores", "Más ventiladores mueven más aire, pero también hacen más ruido. Para uso de oficina, uno o dos suelen bastar."],
-      ["Portátiles que se calientan", "Si tu equipo se calienta al jugar o al editar, una base con más coolers ayuda a ventilarlo mejor."],
-      ["Inclinación", "Los modelos reclinables te dejan ajustar el ángulo del teclado para una postura más cómoda."],
-      ["Si el equipo se recalienta con frecuencia", "Una base ayuda, pero a veces el problema es polvo acumulado. Un mantenimiento preventivo puede resolverlo de raíz."]
-    ],
-    "faq": [
-      {"q": "¿Una base refrigerante sirve para cualquier portátil?", "a": "Funciona con la mayoría de portátiles de tamaño estándar. Si tienes dudas sobre el tamaño del tuyo, escríbenos con el modelo y te orientamos."},
-      {"q": "¿Cómo se alimenta?", "a": "Normalmente se conecta por USB al propio portátil. Te confirmamos los detalles de cada referencia al cotizar."},
-      {"q": "Mi portátil se calienta mucho, ¿qué hago?", "a": "Además de la base, conviene un mantenimiento preventivo con limpieza interna. Cuéntanos por WhatsApp y lo revisamos."}
-    ],
-    "services": ["mantenimiento-preventivo", "optimizacion-y-repotenciacion", "venta-de-accesorios-tecnologicos"]
-  }
-]
+{
+  "items": [
+    {
+      "slug": "computadores",
+      "name": "Computadores",
+      "kicker": "Portátiles nuevos y repotenciados",
+      "h1": "Portátiles y computadores en Medellín",
+      "title": "Portátiles y computadores en Medellín | JMSYSTEMS",
+      "desc": "Compra portátiles ASUS, HP, Lenovo y Dell en Medellín. Precios de referencia, garantía desde 3 meses, cotización por WhatsApp y envíos a toda Colombia.",
+      "ogImage": "/assets/img/productos/laptop.webp",
+      "icon": "laptop",
+      "intro": "Elige entre portátiles ASUS, Dell, HP y Lenovo para estudiar, trabajar o llevar el negocio. Cada referencia muestra procesador, memoria, almacenamiento y pantalla, y el precio es de referencia: lo confirmamos contigo por WhatsApp junto con la disponibilidad y el tiempo de entrega. Vendemos en Medellín, el Valle de Aburrá y el Oriente antioqueño, y enviamos a toda Colombia.",
+      "guideTitle": "Cómo elegir tu computador",
+      "guide": [
+        {
+          "titulo": "Para estudiar y oficina",
+          "texto": "Un procesador Core i3 o Core i5, 8 a 16 GB de RAM y un SSD de 512 GB cubren navegar, videollamadas, documentos y hojas de cálculo sin tropiezos."
+        },
+        {
+          "titulo": "Para trabajar con varias aplicaciones a la vez",
+          "texto": "Si abres muchas pestañas, programas de diseño o contabilidad al tiempo, busca 16 GB de RAM o más y un procesador Core i5 o Core i7."
+        },
+        {
+          "titulo": "Pantalla y tamaño",
+          "texto": "Las pantallas Full HD se ven más nítidas para leer y editar. Un portátil de 14\" pesa menos para llevarlo todos los días; uno de 15,6\" o 16\" da más espacio de trabajo."
+        },
+        {
+          "titulo": "Sistema operativo",
+          "texto": "Algunos equipos vienen con Windows 11 Pro, útil en empresas. Si necesitas instalación o configuración de programas, podemos hacerla como servicio adicional."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Los computadores son nuevos o repotenciados?",
+          "a": "Trabajamos equipos nuevos y repotenciados. Al cotizar por WhatsApp te confirmamos el estado exacto de la referencia que te interesa."
+        },
+        {
+          "q": "¿Qué garantía tienen los computadores?",
+          "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te confirmamos el tiempo exacto al cotizar."
+        },
+        {
+          "q": "¿Hacen envíos de computadores fuera de Medellín?",
+          "a": "Sí, enviamos a toda Colombia. Escríbenos para confirmar disponibilidad, costo y tiempo de entrega."
+        },
+        {
+          "q": "¿Puedo pagar por transferencia?",
+          "a": "Sí. Aceptamos transferencia y efectivo."
+        }
+      ],
+      "services": [
+        "venta-de-computadores-y-componentes",
+        "instalacion-de-ssd-y-ampliacion-de-ram",
+        "formateo-e-instalacion-de-windows",
+        "asesoria-tecnologica-para-hogares-y-empresas"
+      ]
+    },
+    {
+      "slug": "teclados",
+      "name": "Teclados",
+      "kicker": "Alámbricos e inalámbricos",
+      "h1": "Teclados en Medellín",
+      "title": "Teclados en Medellín: alámbricos e inalámbricos | JMSYSTEMS",
+      "desc": "Compra teclados USB e inalámbricos en Medellín: Genius, Logitech, Iconnex y más desde $27.000. Cotiza por WhatsApp y recibe en toda Colombia.",
+      "ogImage": "/assets/img/productos/portada-teclados.webp",
+      "icon": "keyboard",
+      "intro": "Teclados para la oficina, el estudio y el hogar, desde modelos USB sencillos hasta teclados inalámbricos ergonómicos con reposamanos. Compara las referencias, mira el precio de referencia y cotiza la que te guste por WhatsApp. Atendemos en Medellín y enviamos a toda Colombia.",
+      "guideTitle": "Cómo elegir tu teclado",
+      "guide": [
+        {
+          "titulo": "Alámbrico (USB)",
+          "texto": "Se conecta y funciona sin pilas ni emparejamiento. Es la opción más económica y estable para un computador de escritorio."
+        },
+        {
+          "titulo": "Inalámbrico",
+          "texto": "Libera el escritorio de cables y sirve para usarlo a cierta distancia. Necesita pilas y un receptor USB."
+        },
+        {
+          "titulo": "Ergonómico con reposamanos",
+          "texto": "Si pasas muchas horas escribiendo, un reposamanos ayuda a mantener una postura más cómoda."
+        },
+        {
+          "titulo": "Tamaño completo",
+          "texto": "Los modelos de tamaño estándar incluyen teclado numérico, útil para contabilidad, inventarios y hojas de cálculo."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Los teclados sirven para portátil y para computador de escritorio?",
+          "a": "Sí. Los teclados USB e inalámbricos con receptor USB funcionan en portátiles y computadores de escritorio con puerto USB disponible."
+        },
+        {
+          "q": "¿Tienen garantía?",
+          "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te la confirmamos al cotizar."
+        },
+        {
+          "q": "¿Hacen envíos?",
+          "a": "Sí, enviamos accesorios a toda Colombia. Escríbenos por WhatsApp para confirmar disponibilidad y tiempo de entrega."
+        }
+      ],
+      "services": [
+        "venta-de-accesorios-tecnologicos",
+        "asesoria-tecnologica-para-hogares-y-empresas",
+        "soporte-tecnico-presencial"
+      ]
+    },
+    {
+      "slug": "mouse",
+      "name": "Mouse",
+      "kicker": "Alámbricos e inalámbricos",
+      "h1": "Mouse en Medellín",
+      "title": "Mouse en Medellín: alámbricos e inalámbricos | JMSYSTEMS",
+      "desc": "Mouse Logitech, Genius y más en Medellín desde $25.000: alámbricos, inalámbricos, ergonómicos y gamer. Cotiza por WhatsApp y recibe en toda Colombia.",
+      "ogImage": "/assets/img/productos/mouse.webp",
+      "icon": "mouse",
+      "intro": "Mouse para trabajar, estudiar y jugar: modelos USB básicos, inalámbricos de 2,4 GHz, ergonómicos y verticales, y opciones gamer con iluminación RGB. Compara referencias y precios de referencia y cotiza la que necesites por WhatsApp. Estamos en Medellín y enviamos a toda Colombia.",
+      "guideTitle": "Cómo elegir tu mouse",
+      "guide": [
+        {
+          "titulo": "Alámbrico",
+          "texto": "Respuesta estable, sin pilas y a buen precio. Ideal para el escritorio fijo y para jugar."
+        },
+        {
+          "titulo": "Inalámbrico 2,4 GHz",
+          "texto": "Un receptor USB pequeño y movimiento libre de cables. Es práctico para portátiles y para llevar de un lado a otro."
+        },
+        {
+          "titulo": "Ergonómico o vertical",
+          "texto": "Pensado para una posición más natural de la mano. Ayuda cuando pasas muchas horas con el mouse."
+        },
+        {
+          "titulo": "Gamer",
+          "texto": "Suelen incluir iluminación RGB y una respuesta rápida. Si juegas a diario, un mouse alámbrico evita que se agoten las pilas en plena partida."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Los mouse inalámbricos necesitan pilas?",
+          "a": "La mayoría funciona con pilas y un receptor USB. Si buscas un modelo específico, te confirmamos por WhatsApp cómo funciona cada referencia."
+        },
+        {
+          "q": "¿Qué garantía tienen?",
+          "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te la confirmamos al cotizar."
+        },
+        {
+          "q": "¿Puedo comprar varios para mi oficina?",
+          "a": "Sí. Escríbenos con la cantidad que necesitas y te cotizamos."
+        }
+      ],
+      "services": [
+        "venta-de-accesorios-tecnologicos",
+        "asesoria-tecnologica-para-hogares-y-empresas",
+        "soporte-tecnico-presencial"
+      ]
+    },
+    {
+      "slug": "combos",
+      "name": "Combos teclado + mouse",
+      "kicker": "El dúo esencial",
+      "h1": "Combos de teclado y mouse en Medellín",
+      "title": "Combos de teclado y mouse en Medellín | JMSYSTEMS",
+      "desc": "Combos de teclado y mouse en Medellín desde $40.000: Logitech, Genius, inalámbricos y alámbricos. Cotiza por WhatsApp y recibe en toda Colombia.",
+      "ogImage": "/assets/img/productos/combo.webp",
+      "icon": "combo",
+      "intro": "Si vas a equipar un puesto de trabajo, un combo de teclado y mouse resuelve las dos piezas de una vez y suele salir más económico. Tenemos combos alámbricos USB, inalámbricos, silenciosos y gamer. Cotiza el que prefieras por WhatsApp; atendemos en Medellín y enviamos a toda Colombia.",
+      "guideTitle": "Cómo elegir tu combo",
+      "guide": [
+        {
+          "titulo": "Para la oficina",
+          "texto": "Un combo alámbrico USB es económico y fácil de reponer cuando equipas varios puestos."
+        },
+        {
+          "titulo": "Para un escritorio ordenado",
+          "texto": "Los combos inalámbricos usan un solo receptor USB para los dos dispositivos y dejan el escritorio sin cables."
+        },
+        {
+          "titulo": "Para espacios compartidos",
+          "texto": "Los modelos con tecnología silenciosa reducen el ruido al escribir y hacer clic."
+        },
+        {
+          "titulo": "Para jugar",
+          "texto": "Los combos gamer incluyen diseño y teclas pensados para sesiones largas."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Un combo inalámbrico usa uno o dos puertos USB?",
+          "a": "Por lo general un solo receptor USB sirve para el teclado y el mouse del combo."
+        },
+        {
+          "q": "¿Tienen garantía?",
+          "a": "La garantía de los productos varía según cada referencia, pero es de 3 meses en adelante. Te la confirmamos al cotizar."
+        },
+        {
+          "q": "¿Cotizan por cantidad para empresas?",
+          "a": "Sí. Cuéntanos cuántos puestos necesitas y te preparamos una cotización por WhatsApp."
+        }
+      ],
+      "services": [
+        "venta-de-accesorios-tecnologicos",
+        "planes-de-soporte-tecnico-para-empresas",
+        "asesoria-tecnologica-para-hogares-y-empresas"
+      ]
+    },
+    {
+      "slug": "soportes-proteccion",
+      "name": "Bases refrigerantes",
+      "kicker": "Para portátil y PC",
+      "h1": "Bases refrigerantes para portátil en Medellín",
+      "title": "Bases refrigerantes para portátil en Medellín | JMSYSTEMS",
+      "desc": "Bases refrigerantes Jaltech y Mobile para portátil en Medellín desde $50.000: 1 a 6 coolers, reclinables y con LED. Cotiza por WhatsApp.",
+      "ogImage": "/assets/img/productos/base.webp",
+      "icon": "fan",
+      "intro": "Una base refrigerante mejora la circulación de aire bajo el portátil y lo deja en un ángulo más cómodo para escribir. Tenemos modelos de uno a seis ventiladores, algunos con iluminación LED. Cotiza la que necesites por WhatsApp; atendemos en Medellín y enviamos a toda Colombia.",
+      "guideTitle": "Cómo elegir tu base refrigerante",
+      "guide": [
+        {
+          "titulo": "Cantidad de ventiladores",
+          "texto": "Más ventiladores mueven más aire, pero también hacen más ruido. Para uso de oficina, uno o dos suelen bastar."
+        },
+        {
+          "titulo": "Portátiles que se calientan",
+          "texto": "Si tu equipo se calienta al jugar o al editar, una base con más coolers ayuda a ventilarlo mejor."
+        },
+        {
+          "titulo": "Inclinación",
+          "texto": "Los modelos reclinables te dejan ajustar el ángulo del teclado para una postura más cómoda."
+        },
+        {
+          "titulo": "Si el equipo se recalienta con frecuencia",
+          "texto": "Una base ayuda, pero a veces el problema es polvo acumulado. Un mantenimiento preventivo puede resolverlo de raíz."
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Una base refrigerante sirve para cualquier portátil?",
+          "a": "Funciona con la mayoría de portátiles de tamaño estándar. Si tienes dudas sobre el tamaño del tuyo, escríbenos con el modelo y te orientamos."
+        },
+        {
+          "q": "¿Cómo se alimenta?",
+          "a": "Normalmente se conecta por USB al propio portátil. Te confirmamos los detalles de cada referencia al cotizar."
+        },
+        {
+          "q": "Mi portátil se calienta mucho, ¿qué hago?",
+          "a": "Además de la base, conviene un mantenimiento preventivo con limpieza interna. Cuéntanos por WhatsApp y lo revisamos."
+        }
+      ],
+      "services": [
+        "mantenimiento-preventivo",
+        "optimizacion-y-repotenciacion",
+        "venta-de-accesorios-tecnologicos"
+      ]
+    }
+  ]
+}

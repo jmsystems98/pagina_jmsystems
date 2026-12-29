@@ -1,15 +1,19 @@
+# Panel de edición JMSYSTEMS (Decap CMS). Se abre en https://jmsystemscolombia.netlify.app/admin/
+# Cada "Publicar" crea un commit en GitHub y Netlify vuelve a generar el sitio solo.
+# IMPORTANTE: los mensajes de commit NO deben llevar "[skip ci]", porque Netlify no publicaría los cambios.
+
 backend:
   name: github
   repo: jmsystems98/pagina_jmsystems
   branch: main   # si tu rama se llama "master", cámbialo aquí
   commit_messages:
-    create: 'Crear {{collection}} "{{slug}}" [skip ci]'
-    update: 'Actualizar {{collection}} "{{slug}}" [skip ci]'
-    delete: 'Eliminar {{collection}} "{{slug}}" [skip ci]'
-    uploadMedia: 'Subir imagen "{{path}}" [skip ci]'
-    deleteMedia: 'Borrar imagen "{{path}}" [skip ci]'
+    create: 'Crear {{collection}} "{{slug}}"'
+    update: 'Actualizar {{collection}} "{{slug}}"'
+    delete: 'Eliminar {{collection}} "{{slug}}"'
+    uploadMedia: 'Subir imagen "{{path}}"'
+    deleteMedia: 'Borrar imagen "{{path}}"'
 
-#publish_mode: editorial_workflow
+#publish_mode: editorial_workflow   # quita el # si quieres revisar los cambios como borrador antes de publicar
 
 locale: es
 slug:
@@ -19,6 +23,9 @@ slug:
 site_url: https://jmsystemscolombia.netlify.app
 display_url: https://jmsystemscolombia.netlify.app
 
+# Las fotos se suben a Cloudinary y el panel guarda la dirección (URL) de la imagen.
+media_folder: assets/img/productos
+public_folder: /assets/img/productos
 media_library:
   name: cloudinary
   config:
@@ -26,216 +33,263 @@ media_library:
     api_key: "765241268688575"
     default_transformations:
       - - fetch_format: auto
+          quality: auto
           width: 700
           crop: limit
-          quality: auto
-
-media_folder: /assets/img/productos
-public_folder: /assets/img/productos
 
 collections:
-  # ---------------- PÁGINA PRINCIPAL Y CONTACTO ----------------
-  - name: sitio
-    label: Página principal y contacto
-    media_folder: /assets/img
-    public_folder: /assets/img
-    files:
-      - label: Banner, logo y contacto
-        name: sitio
-        file: content/sitio.json
-        format: json
-        fields:
-          - { label: Logo, name: logo, widget: image, required: false, choose_url: false }
-          - label: Banner de portada (hero)
-            name: hero
-            widget: object
-            fields:
-              - { label: Texto pequeño superior, name: eyebrow, widget: string, required: false }
-              - { label: Título línea 1, name: title1, widget: string, required: false }
-              - { label: Título línea 2 (en color), name: title2, widget: string, required: false }
-              - { label: Descripción, name: lede, widget: text, required: false }
-              - { label: Imagen del banner, name: image, widget: image, required: false, choose_url: false }
-              - { label: Texto de la insignia, name: badge, widget: string, required: false }
-          - { label: Mapa de cobertura (imagen), name: coverage_map, widget: image, required: false, choose_url: false }
-          - label: Contacto y redes
-            name: contact
-            widget: object
-            fields:
-              - { label: WhatsApp (solo números con indicativo), name: whatsapp, widget: string, hint: "Ej: 573105996075" }
-              - { label: WhatsApp (como se muestra), name: whatsappDisplay, widget: string, hint: "Ej: +57 310 599 6075" }
-              - { label: Ciudad, name: city, widget: string }
-              - { label: Zona de cobertura, name: coverage, widget: string }
-              - { label: Link de Facebook, name: facebook, widget: string }
-              - { label: Nombre en Facebook, name: facebookHandle, widget: string }
-              - { label: Link de Instagram, name: instagram, widget: string }
-              - { label: Usuario de Instagram, name: instagramHandle, widget: string }
-              - { label: Correo (opcional), name: email, widget: string, required: false }
-
-  # ---------------- BANNERS Y PROMOCIONES ----------------
-  - name: banners
-    label: Banners y promociones
-    label_singular: Banner
-    folder: content/banners
-    media_folder: /assets/img/banners
-    public_folder: /assets/img/banners
-    create: true
-    extension: json
-    format: json
-    identifier_field: title
-    summary: "{{title}}"
-    fields:
-      - { label: Título, name: title, widget: string }
-      - { label: Texto corto, name: text, widget: text, required: false }
-      - label: Imagen (computador)
-        name: image
-        widget: image
-        choose_url: false
-        hint: "1600 x 640 px. Se entrega a 1600 px de ancho"
-        media_library:
-          config:
-            default_transformations:
-              - - fetch_format: auto
-                  width: 1600
-                  crop: limit
-                  quality: auto
-      - label: Imagen para celular (opcional)
-        name: image_mobile
-        widget: image
-        required: false
-        choose_url: false
-        hint: "800 x 600 px. Se entrega a 800 px de ancho"
-        media_library:
-          config:
-            default_transformations:
-              - - fetch_format: auto
-                  width: 800
-                  crop: limit
-                  quality: auto
-      - { label: Texto del botón de WhatsApp, name: cta, widget: string, default: "Cotizar por WhatsApp" }
-      - label: Producto de esta promoción (opcional)
-        name: product
-        widget: relation
-        collection: productos
-        search_fields: ["name"]
-        value_field: "name"
-        display_fields: ["name"]
-        required: false
-        hint: "Si eliges uno, aparece el botón Ver detalles y el mensaje de WhatsApp lo incluye"
-      - label: Servicio de esta promoción (opcional)
-        name: service
-        widget: relation
-        collection: servicios
-        search_fields: ["title"]
-        value_field: "title"
-        display_fields: ["title"]
-        required: false
-      - { label: Enlace propio para Ver detalles (opcional), name: link, widget: string, required: false, hint: "Solo si no eliges producto ni servicio. Ej: #catalogo" }
-      - { label: Mostrar desde, name: start, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
-      - { label: Mostrar hasta (inclusive), name: end, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
-      - { label: Publicado, name: published, widget: boolean, default: true }
-      - { label: Orden, name: order, widget: number, default: 100, value_type: int, required: false, hint: "Menor número = aparece primero" }
-
-  # ---------------- PREGUNTAS FRECUENTES ----------------
-  - name: faq
-    label: Preguntas frecuentes
-    files:
-      - label: Preguntas frecuentes
-        name: faq
-        file: content/faq.json
-        format: json
-        fields:
-          - label: Preguntas
-            name: items
-            widget: list
-            summary: "{{fields.question}}"
-            fields:
-              - { label: Pregunta, name: question, widget: string }
-              - { label: Respuesta, name: answer, widget: text }
-                
-  # ---------------- SERVICIOS ----------------
-  - name: servicios
-    label: Servicios
-    label_singular: Servicio
-    folder: content/servicios
-    media_folder: /assets/img/servicios
-    public_folder: /assets/img/servicios
-    create: true
-    extension: json
-    format: json
-    identifier_field: title
-    summary: "{{title}} ({{category}})"
-    fields:
-      - { label: Título, name: title, widget: string }
-      - label: Categoría
-        name: category
-        widget: select
-        options: ["Soporte y mantenimiento", "Redes y conectividad", "Seguridad electrónica", "Venta y asesoría"]
-      - { label: Etiqueta (sobre la imagen), name: tag, widget: string, required: false }
-      - { label: Descripción, name: desc, widget: text }
-      - { label: Imagen, name: image, widget: image, required: false, choose_url: false }
-      - { label: Publicado, name: published, widget: boolean, default: true }
-      - { label: Orden, name: order, widget: number, default: 100, value_type: int, required: false, hint: "Menor número = aparece primero" }
-
-  # ---------------- CATEGORÍAS DEL CATÁLOGO ----------------
-  - name: categorias
-    label: Categorías del catálogo
-    label_singular: Categoría
-    folder: content/categorias
-    media_folder: /assets/img/productos
-    public_folder: /assets/img/productos
-    create: true
-    extension: json
-    format: json
-    identifier_field: title
-    summary: "{{title}}"
-    fields:
-      - { label: Nombre de la categoría, name: title, widget: string }
-      - { label: Subtítulo, name: subtitle, widget: string, required: false }
-      - { label: Imagen de portada, name: image, widget: image, required: false, choose_url: false }
-      - { label: Publicada, name: published, widget: boolean, default: true }
-      - { label: Orden, name: order, widget: number, default: 100, value_type: int, required: false, hint: "Menor número = aparece primero" }
-
-  # ---------------- PRODUCTOS ----------------
+  # ───────────────────────── PRODUCTOS ─────────────────────────
   - name: productos
     label: Productos
-    label_singular: Producto
-    folder: content/productos
-    media_folder: /assets/img/productos
-    public_folder: /assets/img/productos
+    label_singular: Lista de productos
+    files:
+      - name: products
+        label: Todos los productos
+        file: data/products.json
+        format: json
+        fields:
+          - label: Productos
+            name: items
+            widget: list
+            summary: '{{fields.name}} – ${{fields.price}}'
+            add_to_top: true
+            fields:
+              - label: Categoría
+                name: cat
+                widget: select
+                options:
+                  - { label: Computadores, value: computadores }
+                  - { label: Teclados, value: teclados }
+                  - { label: Mouse, value: mouse }
+                  - { label: Combos teclado + mouse, value: combos }
+                  - { label: Bases refrigerantes, value: soportes-proteccion }
+              - { label: Nombre del producto, name: name, widget: string }
+              - { label: Marca o tipo (sirve para los filtros), name: tag, widget: string, required: false, hint: 'Computadores: ASUS, Dell, HP, Lenovo. Teclados, mouse y combos: Alámbrico o Inalámbrico. Bases: déjalo vacío.' }
+              - { label: Descripción, name: desc, widget: text }
+              - label: Características destacadas (etiquetas cortas)
+                name: specs
+                widget: list
+                required: false
+                hint: 'Ejemplo: 16 GB RAM, SSD 512 GB, 15,6"'
+                field: { label: Característica, name: spec, widget: string }
+              - { label: Precio en pesos (solo números, sin puntos), name: price, widget: number, value_type: int, min: 0 }
+              - { label: Foto principal, name: img, widget: image, required: false }
+              - label: Más fotos (el cliente las desliza)
+                name: gallery
+                widget: list
+                required: false
+                field: { label: Foto, name: foto, widget: image }
+              - { label: Destacado en la portada, name: featured, widget: boolean, default: false, required: false }
+
+  # ───────────────────────── SERVICIOS ─────────────────────────
+  - name: servicios
+    label: Servicios
+    files:
+      - name: services
+        label: Los 20 servicios
+        file: data/services.json
+        format: json
+        fields:
+          - label: Servicios
+            name: items
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { label: Dirección de la página (no la cambies), name: slug, widget: string, hint: 'Si la cambias, la página cambia de URL y Google la tendrá que reindexar.' }
+              - label: Grupo
+                name: group
+                widget: select
+                options:
+                  - { label: Soporte y mantenimiento, value: soporte }
+                  - { label: Redes y conectividad, value: redes }
+                  - { label: Seguridad electrónica, value: seguridad }
+                  - { label: Venta y asesoría, value: venta }
+              - { label: Nombre del servicio, name: name, widget: string }
+              - { label: Resumen corto (una frase), name: short, widget: string }
+              - { label: Título grande de la página (H1), name: h1, widget: string }
+              - { label: Título para Google (máx. 60 caracteres), name: title, widget: string }
+              - { label: Descripción para Google (120 a 155 caracteres), name: desc, widget: text }
+              - { label: Introducción, name: intro, widget: text }
+              - { label: '¿Cuándo lo necesitas?', name: when, widget: list, field: { label: Situación, name: item, widget: string } }
+              - { label: Qué incluye, name: includes, widget: list, field: { label: Incluye, name: item, widget: string } }
+              - label: Preguntas frecuentes
+                name: faq
+                widget: list
+                required: false
+                summary: '{{fields.q}}'
+                fields:
+                  - { label: Pregunta, name: q, widget: string }
+                  - { label: Respuesta, name: a, widget: text }
+              - { label: Servicios relacionados (dirección de cada uno), name: related, widget: list, field: { label: Dirección, name: item, widget: string } }
+              - { label: Categorías de productos relacionadas, name: cats, widget: list, required: false, field: { label: Categoría, name: item, widget: string, hint: 'computadores, teclados, mouse, combos o soportes-proteccion' } }
+          - label: Grupos de servicios (no tocar)
+            name: groups
+            widget: list
+            collapsed: true
+            summary: '{{fields.name}}'
+            fields:
+              - { label: Id, name: id, widget: string }
+              - { label: Nombre, name: name, widget: string }
+              - { label: Icono, name: icon, widget: string }
+              - { label: Frase, name: blurb, widget: string }
+
+  # ───────────────────────── CATEGORÍAS ─────────────────────────
+  - name: categorias
+    label: Categorías del catálogo
+    files:
+      - name: categories
+        label: Categorías
+        file: data/categories.json
+        format: json
+        fields:
+          - label: Categorías
+            name: items
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { label: Dirección de la página (no la cambies), name: slug, widget: string }
+              - { label: Nombre, name: name, widget: string }
+              - { label: Frase corta, name: kicker, widget: string }
+              - { label: Título grande de la página (H1), name: h1, widget: string }
+              - { label: Título para Google (máx. 60 caracteres), name: title, widget: string }
+              - { label: Descripción para Google (120 a 155 caracteres), name: desc, widget: text }
+              - { label: Imagen de la categoría, name: ogImage, widget: string, hint: 'Ruta de la imagen, por ejemplo /assets/img/productos/mouse.webp' }
+              - { label: Icono (no tocar), name: icon, widget: string }
+              - { label: Introducción, name: intro, widget: text }
+              - { label: Título de la guía de compra, name: guideTitle, widget: string }
+              - label: Guía de compra
+                name: guide
+                widget: list
+                summary: '{{fields.titulo}}'
+                fields:
+                  - { label: Título, name: titulo, widget: string }
+                  - { label: Texto, name: texto, widget: text }
+              - label: Preguntas frecuentes
+                name: faq
+                widget: list
+                summary: '{{fields.q}}'
+                fields:
+                  - { label: Pregunta, name: q, widget: string }
+                  - { label: Respuesta, name: a, widget: text }
+              - { label: Servicios relacionados (dirección de cada uno), name: services, widget: list, field: { label: Dirección, name: item, widget: string } }
+
+  # ───────────────────────── ZONAS ─────────────────────────
+  - name: zonas
+    label: Zonas de cobertura
+    files:
+      - name: zones
+        label: Zonas
+        file: data/zones.json
+        format: json
+        fields:
+          - label: Zonas
+            name: items
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { label: Dirección de la página (no la cambies), name: slug, widget: string }
+              - { label: Nombre, name: name, widget: string }
+              - { label: Título grande (H1), name: h1, widget: string }
+              - { label: Título para Google, name: title, widget: string }
+              - { label: Descripción para Google, name: desc, widget: text }
+              - { label: Introducción, name: intro, widget: text }
+              - { label: Título de la lista de lugares, name: placesTitle, widget: string }
+              - { label: Municipios o barrios, name: places, widget: list, field: { label: Lugar, name: item, widget: string } }
+              - { label: Condiciones de atención, name: conditions, widget: list, field: { label: Condición, name: item, widget: string } }
+              - label: Preguntas frecuentes
+                name: faq
+                widget: list
+                summary: '{{fields.q}}'
+                fields:
+                  - { label: Pregunta, name: q, widget: string }
+                  - { label: Respuesta, name: a, widget: text }
+
+  # ───────────────────────── BLOG ─────────────────────────
+  - name: blog
+    label: Guías (blog)
+    label_singular: Guía
+    folder: content/blog
+    extension: md
+    format: frontmatter
     create: true
-    extension: json
-    format: json
-    identifier_field: name
-    summary: "{{name}} — {{price}}"
-    sortable_fields: ["name", "category", "price"]
+    slug: '{{slug}}'
+    summary: '{{title}} ({{date}})'
+    sortable_fields: [date, title]
     fields:
-      - { label: Nombre del producto, name: name, widget: string }
-      - label: Categoría
-        name: category
-        widget: relation
-        collection: categorias
-        search_fields: ["title"]
-        value_field: "{{slug}}"
-        display_fields: ["title"]
-      - { label: Precio, name: price, widget: string, default: "Consultar", hint: 'Escríbelo como "$45.000" o deja "Consultar"' }
-      - { label: Nota (opcional), name: note, widget: string, required: false, hint: "Texto corto bajo el nombre, ej: Incluye garantía" }
-      - { label: Imagen principal, name: image, widget: image, required: false, choose_url: false }
-      - label: Más imágenes (galería)
-        name: gallery
-        widget: image
-        required: false
-        choose_url: false
-        hint: "Pulsa el botón y marca varias fotos a la vez. Con la principal, el cliente verá todas en el catálogo."
-        media_library:
-          config:
-            multiple: true
-      - label: Etiqueta
-        name: badge
-        widget: select
-        required: false
-        options: ["Oferta", "Nuevo", "Últimas unidades"]
-        hint: "Aparece sobre la foto del producto. Déjala vacía si no aplica"
-      - { label: Precio anterior (tachado), name: oldPrice, widget: string, required: false, hint: 'Solo si hay oferta. Ej: "$50.000"' }
-      - { label: Mostrar en Productos destacados, name: featured, widget: boolean, default: false, hint: "Máximo 8 se muestran en la portada" }      
-      - { label: Publicado, name: published, widget: boolean, default: true, hint: "Desactívalo para ocultar el producto (ej: agotado) sin borrarlo" }
-      - { label: Orden, name: order, widget: number, default: 100, value_type: int, required: false, hint: "Menor número = aparece primero. Déjalo en 100 para que salga al final" }
+      - { label: Título, name: title, widget: string }
+      - { label: Fecha, name: date, widget: datetime, format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false, picker_utc: false }
+      - { label: Descripción para Google (120 a 155 caracteres), name: description, widget: text }
+      - { label: Contenido, name: body, widget: markdown, hint: 'Usa títulos de nivel 2 para las secciones. Para enlazar a una página usa rutas como /servicios/mantenimiento-preventivo/' }
+
+  # ───────────────────────── TRABAJOS REALIZADOS ─────────────────────────
+  - name: trabajos
+    label: Trabajos realizados
+    files:
+      - name: trabajos
+        label: Trabajos realizados
+        file: data/trabajos.json
+        format: json
+        fields:
+          - label: Trabajos
+            name: items
+            widget: list
+            add_to_top: true
+            summary: '{{fields.titulo}}'
+            fields:
+              - { label: Título, name: titulo, widget: string }
+              - { label: Qué se hizo, name: descripcion, widget: text }
+              - { label: Zona (ej. Envigado), name: zona, widget: string, required: false }
+              - { label: Fecha, name: fecha, widget: datetime, format: 'YYYY-MM-DD', date_format: 'YYYY-MM-DD', time_format: false, picker_utc: false, required: false }
+              - { label: Foto, name: img, widget: image, required: false }
+
+  # ───────────────────────── TESTIMONIOS ─────────────────────────
+  - name: testimonios
+    label: Testimonios
+    files:
+      - name: testimonios
+        label: Testimonios de clientes
+        file: data/testimonios.json
+        format: json
+        fields:
+          - label: Testimonios
+            name: items
+            widget: list
+            add_to_top: true
+            summary: '{{fields.nombre}}'
+            fields:
+              - { label: Lo que dijo el cliente (solo opiniones reales), name: texto, widget: text }
+              - { label: Nombre, name: nombre, widget: string }
+              - { label: Detalle (empresa o barrio), name: detalle, widget: string, required: false }
+
+  # ───────────────────────── DATOS DEL SITIO ─────────────────────────
+  - name: sitio
+    label: Datos del negocio
+    files:
+      - name: site
+        label: Teléfono, horario y redes
+        file: data/site.json
+        format: json
+        fields:
+          - { label: Nombre del negocio, name: name, widget: string }
+          - { label: Dirección web del sitio, name: url, widget: string, hint: 'Cámbiala solo si compras un dominio propio.' }
+          - { label: Frase del negocio, name: tagline, widget: string }
+          - { label: Teléfono (con +57, sin espacios), name: phone, widget: string }
+          - { label: Teléfono para mostrar, name: phoneDisplay, widget: string }
+          - { label: Número de WhatsApp (57 + número, sin +), name: wa, widget: string }
+          - { label: Correo, name: email, widget: string, required: false }
+          - { label: Ciudad, name: city, widget: string }
+          - { label: Departamento, name: region, widget: string }
+          - { label: País (código), name: country, widget: string }
+          - { label: Horario, name: hours, widget: string }
+          - { label: Ruta del logo, name: logo, widget: string }
+          - { label: Ruta de la foto de la portada, name: heroImage, widget: string }
+          - { label: Ruta del mapa de cobertura, name: mapImage, widget: string }
+          - { label: Código de verificación de Google, name: googleVerification, widget: string, required: false }
+          - { label: Fecha de última actualización (AAAA-MM-DD), name: updated, widget: string, hint: 'Cámbiala cuando hagas cambios importantes; se usa en el sitemap.' }
+          - label: Redes sociales
+            name: social
+            widget: list
+            required: false
+            summary: '{{fields.url}}'
+            fields:
+              - { label: Enlace (https://...), name: url, widget: string }

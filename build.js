@@ -13,11 +13,13 @@ const site = readJSON('site.json');
 const SV = readJSON('services.json');
 const groups = SV.groups;
 const services = SV.items;
-const products = readJSON('products.json');
-const categories = readJSON('categories.json');
-const zones = readJSON('zones.json');
-const trabajos = readJSON('trabajos.json');
-const testimonios = readJSON('testimonios.json');
+// Los archivos editables desde el panel guardan su lista dentro de { "items": [...] }
+const readList = (f) => { const d = readJSON(f); return Array.isArray(d) ? d : d.items || []; };
+const products = readList('products.json');
+const categories = readList('categories.json');
+const zones = readList('zones.json');
+const trabajos = readList('trabajos.json');
+const testimonios = readList('testimonios.json');
 
 /* ---------- utilidades ---------- */
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -53,6 +55,9 @@ const ICONS = {
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   search: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
+  share: '<circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/>',
+  prev: '<path d="M15 5l-7 7 7 7"/>',
+  next: '<path d="M9 5l7 7-7 7"/>',
 };
 const icon = (n, cls = '') =>
   `<svg class="ic ${cls}" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n] || ''}</svg>`;
@@ -62,6 +67,7 @@ function inline(t) {
   return esc(t)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*(.+?)\*/g, '<em>$1</em>')
+    .replace(/(^|[\s(])_(.+?)_(?=[\s).,;:!?]|$)/g, '$1<em>$2</em>')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, a, h) => `<a href="${h}">${a}</a>`);
 }
 function md(src) {
@@ -81,6 +87,25 @@ function md(src) {
   flushP(); flushL();
   return out;
 }
+/* Encabezado tipo YAML simple: clave: valor, con comillas y líneas continuadas (como las escribe el panel). */
+function parseFrontMatter(src) {
+  const meta = {};
+  let key = null;
+  const unquote = (v) => {
+    v = v.trim();
+    if (v.startsWith('"') && v.endsWith('"') && v.length > 1) { try { return JSON.parse(v); } catch { return v.slice(1, -1); } }
+    if (v.startsWith("'") && v.endsWith("'") && v.length > 1) return v.slice(1, -1).replace(/''/g, "'");
+    return v;
+  };
+  const raw = {};
+  for (const ln of src.split('\n')) {
+    if (/^\s+\S/.test(ln) && key) { raw[key] += ' ' + ln.trim(); continue; }
+    const i = ln.indexOf(':');
+    if (i > 0) { key = ln.slice(0, i).trim(); raw[key] = ln.slice(i + 1).trim(); }
+  }
+  for (const k of Object.keys(raw)) meta[k] = unquote(raw[k].replace(/^[>|][+-]?\s*/, ''));
+  return meta;
+}
 function loadPosts() {
   const dir = path.join(ROOT, 'content', 'blog');
   if (!fs.existsSync(dir)) return [];
@@ -88,8 +113,7 @@ function loadPosts() {
     const raw = fs.readFileSync(path.join(dir, f), 'utf8').replace(/\r/g, '');
     const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
     if (!m) throw new Error(`Falta el encabezado (---) en ${f}`);
-    const meta = {};
-    m[1].split('\n').forEach((ln) => { const i = ln.indexOf(':'); if (i > 0) meta[ln.slice(0, i).trim()] = ln.slice(i + 1).trim(); });
+    const meta = parseFrontMatter(m[1]);
     ['title', 'date', 'description'].forEach((k) => { if (!meta[k]) throw new Error(`Falta "${k}" en ${f}`); });
     const body = m[2].trim();
     return { slug: f.replace(/\.md$/, ''), ...meta, html: md(body), words: body.split(/\s+/).length };
@@ -154,16 +178,29 @@ const waBtn = (label, text, cls = '') =>
 const ctaBand = (title, text = 'Hola JMSYSTEMS, quiero más información.') =>
   `<section class="cta-band"><div class="container cta-inner"><h2>${esc(title)}</h2>${waBtn('Escribir por WhatsApp', text, 'btn-lg')}</div></section>`;
 
+/* Botón "Compartir": el JS lo muestra (usa el menú nativo del celular o un menú propio). */
+const shareBtn = (title, urlPath, cls = 'btn-ghost') =>
+  `<span class="share-wrap"><button type="button" class="btn ${cls}" data-share data-title="${esc(title)}" data-url="${esc(abs(urlPath))}" hidden>${icon('share')}<span>Compartir</span></button></span>`;
+
+const productImages = (p) => [...new Set([p.img, ...(p.gallery || [])].filter(Boolean))];
+const productId = (p) => slugify(p.name);
+
 function productCard(p) {
+  const pagePath = `/catalogo/${p.cat}/`; // el enlace para compartir apunta a la tarjeta dentro de su categoría
   const price = `$ ${money(p.price)}`;
-  const specs = p.specs ? `<ul class="chips">${p.specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : '';
-  const img = p.img
-    ? `<img src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy" decoding="async" width="400" height="400">`
-    : `<span class="pimg-empty">${icon(catBySlug[p.cat].icon, 'ic-xl')}</span>`;
-  return `<article class="pcard" data-name="${esc(p.name.toLowerCase())}" data-tag="${esc(p.tag || '')}" data-price="${p.price}">
-<div class="pimg">${img}</div>
+  const specs = p.specs && p.specs.length ? `<ul class="chips">${p.specs.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : '';
+  const imgs = productImages(p);
+  const slides = imgs.length
+    ? imgs.map((src, i) => `<div class="gslide"><img src="${esc(src)}" alt="${esc(p.name)}${imgs.length > 1 ? ` – foto ${i + 1} de ${imgs.length}` : ''}" loading="lazy" decoding="async" width="400" height="400"></div>`).join('')
+    : `<div class="gslide"><span class="pimg-empty">${icon(catBySlug[p.cat].icon, 'ic-xl')}</span></div>`;
+  const nav = imgs.length > 1
+    ? `<button type="button" class="gnav prev" aria-label="Foto anterior" hidden>${icon('prev')}</button><button type="button" class="gnav next" aria-label="Foto siguiente" hidden>${icon('next')}</button><span class="gcount" aria-hidden="true">1 / ${imgs.length}</span><div class="gdots" aria-hidden="true">${imgs.map((_, i) => `<i${i === 0 ? ' class="on"' : ''}></i>`).join('')}</div>`
+    : '';
+  const id = productId(p);
+  return `<article class="pcard" id="${id}" data-name="${esc(p.name.toLowerCase())}" data-tag="${esc(p.tag || '')}" data-price="${p.price}">
+<div class="gallery" data-gallery><div class="gtrack" tabindex="0" role="group" aria-label="Fotos de ${esc(p.name)}">${slides}</div>${nav}</div>
 <div class="pbody"><h3>${esc(p.name)}</h3>${specs}<p class="pdesc">${esc(p.desc)}</p>
-<div class="pfoot"><strong class="price">${price}</strong><a class="btn btn-wa btn-sm" href="${wa(`Hola JMSYSTEMS, quiero cotizar: ${p.name} (${price})`)}" target="_blank" rel="noopener" aria-label="Cotizar ${esc(p.name)} por WhatsApp">Cotizar</a></div></div></article>`;
+<div class="pfoot"><strong class="price">${price}</strong><div class="pact">${shareBtn(p.name, `${pagePath}#${id}`, 'btn-line btn-sm')}<a class="btn btn-wa btn-sm" href="${wa(`Hola JMSYSTEMS, quiero cotizar: ${p.name} (${price})`)}" target="_blank" rel="noopener" aria-label="Cotizar ${esc(p.name)} por WhatsApp">${icon('whatsapp')}<span>Cotizar</span></a></div></div></div></article>`;
 }
 
 function svcLink(s) { return `<li><a href="/servicios/${s.slug}/">${esc(s.name)}</a></li>`; }
@@ -224,7 +261,7 @@ function layout({ path: p, title, desc, ogImage, ld: lds = [], body, noindex = f
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
 <meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}">
-<meta name="theme-color" content="#0D3B2E">
+<meta name="theme-color" content="#0A1A3F">
 ${site.googleVerification ? `<meta name="google-site-verification" content="${esc(site.googleVerification)}">` : ''}
 <meta property="og:site_name" content="${esc(site.name)}">
 <meta property="og:locale" content="es_CO">
@@ -412,7 +449,7 @@ function buildService(s) {
   const cats = (s.cats || []).map((c) => catBySlug[c]).filter(Boolean);
   const body = `${hero({
     crumbs, kicker: g.name, h1: s.h1, lead: s.short,
-    ctas: waBtn('Cotizar por WhatsApp', msg) + `<a class="btn btn-ghost" href="/catalogo/">Ver catálogo</a>`,
+    ctas: waBtn('Cotizar por WhatsApp', msg) + shareBtn(s.name, `/servicios/${s.slug}/`) + `<a class="btn btn-ghost" href="/catalogo/">Ver catálogo</a>`,
   })}
 <section class="section"><div class="container svc-layout">
 <div class="svc-main">
@@ -426,6 +463,7 @@ function buildService(s) {
 <li>${icon('clock')}<span>${esc(site.hours)}</span></li>
 <li>${icon('shield')}<span>Reparaciones con 15 días de garantía.</span></li></ul>
 ${waBtn('Cotizar por WhatsApp', msg, 'btn-block')}
+<div class="side-share">${shareBtn(s.name, `/servicios/${s.slug}/`, 'btn-line btn-block')}</div>
 <p class="side-links"><a href="/zonas/medellin/">Zona Medellín</a> · <a href="/zonas/valle-de-aburra/">Valle de Aburrá</a> · <a href="/zonas/oriente-antioqueno/">Oriente</a></p>
 </aside></div></section>
 ${faqHTML(s.faq, `Preguntas sobre ${s.name.charAt(0).toLowerCase()}${s.name.slice(1)}`)}
@@ -487,7 +525,7 @@ ${tags.length > 1 ? `<div class="filters" role="group" aria-label="Filtrar"><but
   const svc = (c.services || []).map((x) => svcBySlug[x]).filter(Boolean);
   const body = `${hero({
     crumbs, kicker: c.kicker, h1: c.h1, lead: c.intro,
-    ctas: waBtn('Preguntar por WhatsApp', `Hola JMSYSTEMS, quiero información sobre: ${c.name}`),
+    ctas: waBtn('Preguntar por WhatsApp', `Hola JMSYSTEMS, quiero información sobre: ${c.name}`) + shareBtn(c.h1, `/catalogo/${c.slug}/`),
   })}
 <section class="section"><div class="container">
 ${toolbar}
@@ -496,7 +534,7 @@ ${toolbar}
 <p class="empty" data-empty hidden>No encontramos productos con esa búsqueda. Escríbenos por WhatsApp y te ayudamos a conseguirlo.</p>
 <p class="note">Los precios mostrados son de referencia y pueden variar según disponibilidad. Escríbenos por WhatsApp para confirmar el precio final y el tiempo de entrega.</p>
 </div></section>
-<section class="section alt"><div class="container"><h2>${esc(c.guideTitle)}</h2><div class="guide">${c.guide.map((g) => `<div><h3>${esc(g[0])}</h3><p>${esc(g[1])}</p></div>`).join('')}</div></div></section>
+<section class="section alt"><div class="container"><h2>${esc(c.guideTitle)}</h2><div class="guide">${c.guide.map((g) => `<div><h3>${esc(g.titulo)}</h3><p>${esc(g.texto)}</p></div>`).join('')}</div></div></section>
 ${faqHTML(c.faq, `Preguntas frecuentes sobre ${c.name.toLowerCase()}`)}
 <section class="section ${c.faq && c.faq.length ? 'alt' : ''}"><div class="container">
 ${svc.length ? `<h2>Servicios relacionados</h2><div class="hub-grid">${svc.map((r) => `<a class="hub-card" href="/servicios/${r.slug}/"><h3>${esc(r.name)}</h3><p>${esc(r.short)}</p><span class="more">Ver servicio</span></a>`).join('')}</div>` : ''}
@@ -507,7 +545,7 @@ ${ctaBand(`¿Quieres cotizar ${c.name.toLowerCase()}?`, `Hola JMSYSTEMS, quiero 
     ld: [
       crumbsLD(crumbs),
       { '@context': 'https://schema.org', '@type': 'CollectionPage', name: c.h1, url: abs(`/catalogo/${c.slug}/`), description: c.desc, isPartOf: { '@id': site.url + '/#sitio' } },
-      { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Product', name: p.name, description: p.desc, ...(p.img ? { image: abs(p.img) } : {}), brand: { '@type': 'Brand', name: p.tag && c.slug === 'computadores' ? p.tag : p.name.split(' ')[0] }, offers: { '@type': 'Offer', url: abs(`/catalogo/${c.slug}/`), priceCurrency: 'COP', price: p.price, seller: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: site.name } } } })) },
+      { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: ps.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Product', name: p.name, description: p.desc, ...(p.img ? { image: productImages(p).map(abs) } : {}), brand: { '@type': 'Brand', name: p.tag && c.slug === 'computadores' ? p.tag : p.name.split(' ')[0] }, offers: { '@type': 'Offer', url: abs(`/catalogo/${c.slug}/`), priceCurrency: 'COP', price: p.price, seller: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: site.name } } } })) },
       faqLD(c.faq),
     ],
     body,
@@ -608,7 +646,7 @@ function buildBlog() {
     emit(`/blog/${p.slug}/`, layout({
       path: `/blog/${p.slug}/`, title: `${p.title} | JMSYSTEMS`.length > 62 ? `${p.title}` : `${p.title} | JMSYSTEMS`, desc: p.description, type: 'article',
       ld: [crumbsLD(pc), { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.date, inLanguage: 'es-CO', mainEntityOfPage: abs(`/blog/${p.slug}/`), image: abs(site.logo), author: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: site.name }, publisher: { '@id': BUSINESS_ID, '@type': 'LocalBusiness', name: site.name } }],
-      body: `<section class="page-hero"><div class="container narrow">${crumbsHTML(pc)}<p class="kicker">${esc(fmtDate(p.date))}</p><h1>${esc(p.title)}</h1><p class="lead">${esc(p.description)}</p></div></section>
+      body: `<section class="page-hero"><div class="container narrow">${crumbsHTML(pc)}<p class="kicker">${esc(fmtDate(p.date))}</p><h1>${esc(p.title)}</h1><p class="lead">${esc(p.description)}</p><div class="btn-row">${shareBtn(p.title, `/blog/${p.slug}/`)}</div></div></section>
 <article class="section"><div class="container narrow prose">${p.html}</div></article>
 <section class="section alt"><div class="container"><h2>Más guías</h2><div class="bgrid">${more.map(postCard).join('')}</div></div></section>${ctaBand('¿Necesitas ayuda con tu equipo?')}`,
     }), { lastmod: p.date });
@@ -635,7 +673,7 @@ function buildExtras() {
     body: `<section class="page-hero"><div class="container narrow"><h1>No encontramos esa página</h1><p class="lead">Puede que el enlace haya cambiado. Estos son los caminos más usados:</p>
 <p class="pills"><a class="pill" href="/">Inicio</a><a class="pill" href="/servicios/">Servicios</a><a class="pill" href="/catalogo/">Catálogo</a><a class="pill" href="/contacto/">Contacto</a></p></div></section>`,
   }));
-  fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
+  fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: ${site.url}/sitemap.xml\n`);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages
     .map((p) => `  <url><loc>${p.loc}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('\n')}\n</urlset>\n`;
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), xml);
@@ -668,6 +706,7 @@ fs.mkdirSync(DIST, { recursive: true });
 copyDir(path.join(ROOT, 'assets'), path.join(DIST, 'assets'));
 copyDir(path.join(ROOT, 'src', 'css'), path.join(DIST, 'css'));
 copyDir(path.join(ROOT, 'src', 'js'), path.join(DIST, 'js'));
+copyDir(path.join(ROOT, 'admin'), path.join(DIST, 'admin')); // panel de edición (Decap CMS)
 
 buildHome();
 buildServicesHub();

@@ -1,62 +1,124 @@
-[
-  {
-    "slug": "medellin",
-    "name": "Medellín",
-    "h1": "Soporte técnico y computadores en Medellín",
-    "title": "Soporte técnico y computadores en Medellín | JMSYSTEMS",
-    "desc": "Soporte técnico a domicilio, mantenimiento y venta de computadores y accesorios en Medellín. Atención de lunes a viernes. Cotiza por WhatsApp.",
-    "intro": "JMSYSTEMS atiende en Medellín: vamos a tu casa u oficina a reparar, mantener y configurar tus equipos, y vendemos computadores y accesorios con garantía. Lo que ves en este sitio lo coordinamos directamente por WhatsApp con el técnico que te va a atender.",
-    "placesTitle": "Barrios y sectores de Medellín donde atendemos",
-    "places": ["El Poblado", "Laureles", "Estadio", "Belén", "Robledo", "La América", "Buenos Aires", "Castilla", "Candelaria (Centro)", "San Javier", "Aranjuez", "Manrique"],
-    "conditions": [
-      "Atención a domicilio de lunes a viernes, de 8:00 a. m. a 5:00 p. m.",
-      "Si la visita es solo para cotizar, el desplazamiento cuesta $20.000. Si haces el trabajo con nosotros, no lo cobramos.",
-      "Soporte remoto disponible sin desplazamiento."
-    ],
-    "faq": [
-      {"q": "¿Atienden a domicilio en Medellín?", "a": "Sí, vamos a tu casa u oficina en Medellín de lunes a viernes, de 8:00 a. m. a 5:00 p. m."},
-      {"q": "¿Dónde puedo comprar un computador en Medellín?", "a": "Puedes ver los portátiles disponibles en nuestro catálogo y cotizar por WhatsApp. Entregamos en Medellín y enviamos a toda Colombia."},
-      {"q": "¿Cómo pido una cotización?", "a": "Escríbenos por WhatsApp contándonos qué necesitas o qué falla tienes, y te respondemos lo más rápido posible."}
-    ]
-  },
-  {
-    "slug": "valle-de-aburra",
-    "name": "Valle de Aburrá",
-    "h1": "Soporte técnico en el Valle de Aburrá",
-    "title": "Soporte técnico en el Valle de Aburrá | JMSYSTEMS",
-    "desc": "Soporte técnico a domicilio, redes, cámaras y venta de tecnología en Bello, Envigado, Itagüí, Sabaneta, La Estrella y todo el Valle de Aburrá.",
-    "intro": "Atendemos a domicilio en todo el Valle de Aburrá: hogares, oficinas y locales. Si necesitas reparar un equipo, montar una red o instalar cámaras, coordinamos la visita por WhatsApp y llegamos a tu puerta.",
-    "placesTitle": "Municipios del Valle de Aburrá que atendemos",
-    "places": ["Bello", "Envigado", "Itagüí", "Sabaneta", "La Estrella", "Caldas", "Copacabana", "Girardota", "Barbosa"],
-    "conditions": [
-      "Atención a domicilio de lunes a viernes, de 8:00 a. m. a 5:00 p. m.",
-      "Si la visita es solo para cotizar, el desplazamiento cuesta $20.000. Si haces el trabajo con nosotros, no lo cobramos.",
-      "Soporte remoto disponible sin desplazamiento."
-    ],
-    "faq": [
-      {"q": "¿Atienden en Envigado, Itagüí, Sabaneta y Bello?", "a": "Sí, atendemos en todo el Valle de Aburrá. Escríbenos tu municipio y coordinamos la visita."},
-      {"q": "¿Tienen costo de desplazamiento?", "a": "Solo si la visita es únicamente para cotizar: $20.000. Si decides hacer el trabajo con nosotros, no se cobra."},
-      {"q": "¿Venden computadores y accesorios en el Valle de Aburrá?", "a": "Sí. Puedes cotizar por WhatsApp y coordinamos la entrega."}
-    ]
-  },
-  {
-    "slug": "oriente-antioqueno",
-    "name": "Oriente antioqueño",
-    "h1": "Soporte técnico en el Oriente antioqueño",
-    "title": "Soporte técnico en el Oriente antioqueño | JMSYSTEMS",
-    "desc": "Soporte técnico, redes y cámaras en el Oriente antioqueño: Rionegro, La Ceja, Marinilla, Guarne y más. Servicio agendado. Cotiza por WhatsApp.",
-    "intro": "Llevamos soporte técnico, redes y cámaras al Oriente antioqueño con servicio agendado. Coordinamos contigo el día y la hora, y si el trabajo está confirmado vamos hasta el lugar sin cobrar el desplazamiento.",
-    "placesTitle": "Municipios del Oriente antioqueño que atendemos",
-    "places": ["Rionegro", "Marinilla", "La Ceja", "El Retiro", "Guarne", "El Carmen de Viboral", "El Santuario", "San Vicente Ferrer", "Guatapé"],
-    "conditions": [
-      "Servicio agendado con anticipación.",
-      "Si el trabajo está confirmado, no cobramos el desplazamiento. Si la visita es solo para cotizar, tiene una tarifa de $50.000.",
-      "Soporte remoto disponible sin desplazamiento."
-    ],
-    "faq": [
-      {"q": "¿Atienden en el Oriente antioqueño?", "a": "Sí, con servicio agendado. Escríbenos por WhatsApp para coordinar el día y la hora."},
-      {"q": "¿Cuánto cuesta el desplazamiento al Oriente?", "a": "Si el trabajo está confirmado, no lo cobramos. Si la visita es solo para cotizar, tiene una tarifa de $50.000."},
-      {"q": "¿Puedo recibir soporte sin que viajen hasta allá?", "a": "Sí. Para fallas de software ofrecemos soporte remoto por videollamada o acceso remoto."}
-    ]
-  }
-]
+{
+  "items": [
+    {
+      "slug": "medellin",
+      "name": "Medellín",
+      "h1": "Soporte técnico y computadores en Medellín",
+      "title": "Soporte técnico y computadores en Medellín | JMSYSTEMS",
+      "desc": "Soporte técnico a domicilio, mantenimiento y venta de computadores y accesorios en Medellín. Atención de lunes a viernes. Cotiza por WhatsApp.",
+      "intro": "JMSYSTEMS atiende en Medellín: vamos a tu casa u oficina a reparar, mantener y configurar tus equipos, y vendemos computadores y accesorios con garantía. Lo que ves en este sitio lo coordinamos directamente por WhatsApp con el técnico que te va a atender.",
+      "placesTitle": "Barrios y sectores de Medellín donde atendemos",
+      "places": [
+        "El Poblado",
+        "Laureles",
+        "Estadio",
+        "Belén",
+        "Robledo",
+        "La América",
+        "Buenos Aires",
+        "Castilla",
+        "Candelaria (Centro)",
+        "San Javier",
+        "Aranjuez",
+        "Manrique"
+      ],
+      "conditions": [
+        "Atención a domicilio de lunes a viernes, de 8:00 a. m. a 5:00 p. m.",
+        "Si la visita es solo para cotizar, el desplazamiento cuesta $20.000. Si haces el trabajo con nosotros, no lo cobramos.",
+        "Soporte remoto disponible sin desplazamiento."
+      ],
+      "faq": [
+        {
+          "q": "¿Atienden a domicilio en Medellín?",
+          "a": "Sí, vamos a tu casa u oficina en Medellín de lunes a viernes, de 8:00 a. m. a 5:00 p. m."
+        },
+        {
+          "q": "¿Dónde puedo comprar un computador en Medellín?",
+          "a": "Puedes ver los portátiles disponibles en nuestro catálogo y cotizar por WhatsApp. Entregamos en Medellín y enviamos a toda Colombia."
+        },
+        {
+          "q": "¿Cómo pido una cotización?",
+          "a": "Escríbenos por WhatsApp contándonos qué necesitas o qué falla tienes, y te respondemos lo más rápido posible."
+        }
+      ]
+    },
+    {
+      "slug": "valle-de-aburra",
+      "name": "Valle de Aburrá",
+      "h1": "Soporte técnico en el Valle de Aburrá",
+      "title": "Soporte técnico en el Valle de Aburrá | JMSYSTEMS",
+      "desc": "Soporte técnico a domicilio, redes, cámaras y venta de tecnología en Bello, Envigado, Itagüí, Sabaneta, La Estrella y todo el Valle de Aburrá.",
+      "intro": "Atendemos a domicilio en todo el Valle de Aburrá: hogares, oficinas y locales. Si necesitas reparar un equipo, montar una red o instalar cámaras, coordinamos la visita por WhatsApp y llegamos a tu puerta.",
+      "placesTitle": "Municipios del Valle de Aburrá que atendemos",
+      "places": [
+        "Bello",
+        "Envigado",
+        "Itagüí",
+        "Sabaneta",
+        "La Estrella",
+        "Caldas",
+        "Copacabana",
+        "Girardota",
+        "Barbosa"
+      ],
+      "conditions": [
+        "Atención a domicilio de lunes a viernes, de 8:00 a. m. a 5:00 p. m.",
+        "Si la visita es solo para cotizar, el desplazamiento cuesta $20.000. Si haces el trabajo con nosotros, no lo cobramos.",
+        "Soporte remoto disponible sin desplazamiento."
+      ],
+      "faq": [
+        {
+          "q": "¿Atienden en Envigado, Itagüí, Sabaneta y Bello?",
+          "a": "Sí, atendemos en todo el Valle de Aburrá. Escríbenos tu municipio y coordinamos la visita."
+        },
+        {
+          "q": "¿Tienen costo de desplazamiento?",
+          "a": "Solo si la visita es únicamente para cotizar: $20.000. Si decides hacer el trabajo con nosotros, no se cobra."
+        },
+        {
+          "q": "¿Venden computadores y accesorios en el Valle de Aburrá?",
+          "a": "Sí. Puedes cotizar por WhatsApp y coordinamos la entrega."
+        }
+      ]
+    },
+    {
+      "slug": "oriente-antioqueno",
+      "name": "Oriente antioqueño",
+      "h1": "Soporte técnico en el Oriente antioqueño",
+      "title": "Soporte técnico en el Oriente antioqueño | JMSYSTEMS",
+      "desc": "Soporte técnico, redes y cámaras en el Oriente antioqueño: Rionegro, La Ceja, Marinilla, Guarne y más. Servicio agendado. Cotiza por WhatsApp.",
+      "intro": "Llevamos soporte técnico, redes y cámaras al Oriente antioqueño con servicio agendado. Coordinamos contigo el día y la hora, y si el trabajo está confirmado vamos hasta el lugar sin cobrar el desplazamiento.",
+      "placesTitle": "Municipios del Oriente antioqueño que atendemos",
+      "places": [
+        "Rionegro",
+        "Marinilla",
+        "La Ceja",
+        "El Retiro",
+        "Guarne",
+        "El Carmen de Viboral",
+        "El Santuario",
+        "San Vicente Ferrer",
+        "Guatapé"
+      ],
+      "conditions": [
+        "Servicio agendado con anticipación.",
+        "Si el trabajo está confirmado, no cobramos el desplazamiento. Si la visita es solo para cotizar, tiene una tarifa de $50.000.",
+        "Soporte remoto disponible sin desplazamiento."
+      ],
+      "faq": [
+        {
+          "q": "¿Atienden en el Oriente antioqueño?",
+          "a": "Sí, con servicio agendado. Escríbenos por WhatsApp para coordinar el día y la hora."
+        },
+        {
+          "q": "¿Cuánto cuesta el desplazamiento al Oriente?",
+          "a": "Si el trabajo está confirmado, no lo cobramos. Si la visita es solo para cotizar, tiene una tarifa de $50.000."
+        },
+        {
+          "q": "¿Puedo recibir soporte sin que viajen hasta allá?",
+          "a": "Sí. Para fallas de software ofrecemos soporte remoto por videollamada o acceso remoto."
+        }
+      ]
+    }
+  ]
+}

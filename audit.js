@@ -7,7 +7,7 @@ const DIST = path.join(__dirname, 'dist');
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'site.json'), 'utf8'));
 
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
-const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html'));
+const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html') && !f.includes(path.join(DIST, 'admin')));
 const toUrl = (f) => '/' + path.relative(DIST, f).replace(/index\.html$/, '').replace(/\\/g, '/');
 
 const pages = {};
